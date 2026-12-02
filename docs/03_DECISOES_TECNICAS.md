@@ -4,7 +4,7 @@
 
 Este documento registra decisões técnicas permanentes ou relevantes para a evolução do Voitechrj Website.
 
-As decisões aqui registradas complementam o `00_CONTEXT.md`, o `01_PRD.md` e o `02_ARQUITETURA.md`. O objetivo é evitar que decisões já tomadas sejam reavaliadas ou alteradas sem uma justificativa técnica clara.
+As decisões aqui registradas complementam o `docs/00_CONTEXT.md`, o `docs/01_PRD.md` e o `docs/02_ARQUITETURA.md`. O objetivo é evitar que decisões já tomadas sejam reavaliadas ou alteradas sem uma justificativa técnica clara.
 
 Uma decisão pode ser revisada no futuro quando os requisitos do produto mudarem. Nesse caso, a nova decisão deve substituir ou atualizar explicitamente a anterior e, quando necessário, os documentos relacionados também devem ser atualizados.
 
@@ -128,7 +128,7 @@ Navegação, tipografia, espaçamento, cards, formulários, botões, imagens e a
 
 **Decisão:** alterações visuais devem considerar o website como um sistema visual único. Cores, tipografia, espaçamentos, componentes, cards, botões e tratamentos de seção não devem ser modificados de forma isolada quando isso causar inconsistência no restante da interface.
 
-A identidade visual específica deve ser detalhada no `04_IDENTIDADE_VISUAL.md` quando esse documento for desenvolvido.
+A identidade visual específica deve ser detalhada no `docs/04_DESIGN.md` quando esse documento for desenvolvido.
 
 ---
 
@@ -178,7 +178,7 @@ Mudanças desse tipo devem ser propostas, avaliadas e registradas na documentaç
 
 Antes de alterações relevantes:
 
-1. consultar o `00_CONTEXT.md`;
+1. consultar o `docs/00_CONTEXT.md`;
 2. consultar o documento relacionado ao assunto;
 3. analisar o código atual;
 4. identificar arquivos e funcionalidades afetados;
@@ -198,17 +198,17 @@ Alterações diretas na branch `main` exigem autorização explícita.
 **Decisão:** a documentação faz parte do projeto e deve acompanhar sua evolução.
 
 ```text
-00_CONTEXT.md
-01_PRD.md
-02_ARQUITETURA.md
-03_DECISOES_TECNICAS.md
-04_IDENTIDADE_VISUAL.md
-05_CONTEUDO.md
-06_TAREFAS.md
-07_CHANGELOG.md
-08_ERROS.md
-09_MANUTENCAO.md
-10_COMO-PEDIR-MUDANCA.md
+docs/00_CONTEXT.md
+docs/01_PRD.md
+docs/02_ARQUITETURA.md
+docs/03_DECISOES_TECNICAS.md
+docs/04_DESIGN.md
+docs/05_CONTEUDO.md
+docs/06_TAREFAS.md
+docs/07_CHANGELOG.md
+docs/08_ERROS.md
+docs/09_MANUTENCAO.md
+docs/10_COMO-PEDIR-MUDANCA.md
 ```
 
 Nem todo documento precisa existir imediatamente. Ele deve ser criado quando houver conteúdo real e útil para o projeto.

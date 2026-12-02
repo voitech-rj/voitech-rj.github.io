@@ -25,7 +25,7 @@ A documentação existente no próprio repositório deve ser consultada antes de
 Toda manutenção deve seguir estas regras:
 
 1. Entender o problema antes de alterar o código.
-2. Consultar `00_CONTEXT.md` antes de alterações relevantes.
+2. Consultar `docs/00_CONTEXT.md` antes de alterações relevantes.
 3. Consultar a documentação específica relacionada ao problema.
 4. Analisar o código existente antes de substituí-lo.
 5. Alterar somente o necessário para resolver o objetivo.
@@ -34,9 +34,9 @@ Toda manutenção deve seguir estas regras:
 8. Evitar dependências externas desnecessárias.
 9. Considerar desktop e mobile em alterações visuais ou responsivas.
 10. Verificar regressões após alterações relevantes.
-11. Registrar problemas reais em `08_ERROS.md`.
-12. Registrar alterações relevantes em `07_CHANGELOG.md`.
-13. Registrar decisões permanentes em `03_DECISOES_TECNICAS.md`.
+11. Registrar problemas reais em `docs/08_ERROS.md`.
+12. Registrar alterações relevantes em `docs/07_CHANGELOG.md`.
+13. Registrar decisões permanentes em `docs/03_DECISOES_TECNICAS.md`.
 14. Manter este documento atualizado quando o processo de manutenção mudar.
 
 ---
@@ -100,7 +100,7 @@ Uma dependência externa só deve ser substituída ou removida após verificar s
 Quando um problema for identificado:
 
 1. Confirmar o problema.
-2. Registrar ou atualizar o problema em `08_ERROS.md` quando ele for relevante.
+2. Registrar ou atualizar o problema em `docs/08_ERROS.md` quando ele for relevante.
 3. Identificar o arquivo ou recurso envolvido.
 4. Investigar a causa antes da correção.
 5. Avaliar possíveis efeitos colaterais.
@@ -108,8 +108,8 @@ Quando um problema for identificado:
 7. Implementar somente após a autorização aplicável.
 8. Validar a correção.
 9. Verificar funcionalidades relacionadas.
-10. Registrar a alteração em `07_CHANGELOG.md` quando publicada.
-11. Atualizar `08_ERROS.md` com a solução e validação quando houver registro do problema.
+10. Registrar a alteração em `docs/07_CHANGELOG.md` quando publicada.
+11. Atualizar `docs/08_ERROS.md` com a solução e validação quando houver registro do problema.
 
 ---
 
@@ -123,7 +123,7 @@ Antes de publicar:
 - manter consistência entre as diferentes seções do site;
 - verificar versão desktop e mobile;
 - verificar links e chamadas para ação;
-- evitar alterações que contradigam o `01_PRD.md` ou `05_CONTEUDO.md` sem atualizar a documentação correspondente.
+- evitar alterações que contradigam o `docs/01_PRD.md` ou `docs/05_CONTEUDO.md` sem atualizar a documentação correspondente.
 
 Alterações puramente editoriais não devem gerar decisões técnicas desnecessárias.
 
@@ -131,7 +131,7 @@ Alterações puramente editoriais não devem gerar decisões técnicas desnecess
 
 ## 7. Alterações visuais
 
-Alterações de identidade visual, layout, tipografia, cores, espaçamento ou componentes devem considerar o sistema visual completo descrito em `04_IDENTIDADE_VISUAL.md`.
+Alterações de identidade visual, layout, tipografia, cores, espaçamento ou componentes devem considerar o sistema visual completo descrito em `docs/04_DESIGN.md`.
 
 Antes de publicar uma alteração visual relevante:
 
@@ -143,7 +143,7 @@ Antes de publicar uma alteração visual relevante:
 - verificar se o conteúdo continua acessível;
 - verificar se a alteração não prejudica conversão ou navegação.
 
-Mudanças estruturais permanentes devem ser registradas em `03_DECISOES_TECNICAS.md` quando aplicável.
+Mudanças estruturais permanentes devem ser registradas em `docs/03_DECISOES_TECNICAS.md` quando aplicável.
 
 ---
 
@@ -177,7 +177,7 @@ Especial atenção deve ser dada a:
 
 O site é publicado a partir do GitHub Pages.
 
-Antes de uma publicação relevante, utilizar como referência o checklist de testes definido em `06_TAREFAS.md`.
+Antes de uma publicação relevante, utilizar como referência o checklist de testes definido em `docs/06_TAREFAS.md`.
 
 O mínimo recomendado é verificar:
 
@@ -226,17 +226,17 @@ A documentação deve acompanhar a evolução real do projeto.
 
 | Situação | Documento relacionado |
 |---|---|
-| Contexto geral ou regra fundamental | `00_CONTEXT.md` |
-| Requisito ou objetivo do produto | `01_PRD.md` |
-| Estrutura técnica | `02_ARQUITETURA.md` |
-| Decisão técnica permanente | `03_DECISOES_TECNICAS.md` |
-| Identidade visual | `04_IDENTIDADE_VISUAL.md` |
-| Conteúdo e informações publicadas | `05_CONTEUDO.md` |
-| Planejamento e tarefas | `06_TAREFAS.md` |
-| Histórico de alterações | `07_CHANGELOG.md` |
-| Erros e problemas conhecidos | `08_ERROS.md` |
-| Processo de manutenção | `09_MANUTENCAO.md` |
-| Forma de solicitar mudanças | `10_COMO-PEDIR-MUDANCA.md` |
+| Contexto geral ou regra fundamental | `docs/00_CONTEXT.md` |
+| Requisito ou objetivo do produto | `docs/01_PRD.md` |
+| Estrutura técnica | `docs/02_ARQUITETURA.md` |
+| Decisão técnica permanente | `docs/03_DECISOES_TECNICAS.md` |
+| Identidade visual | `docs/04_DESIGN.md` |
+| Conteúdo e informações publicadas | `docs/05_CONTEUDO.md` |
+| Planejamento e tarefas | `docs/06_TAREFAS.md` |
+| Histórico de alterações | `docs/07_CHANGELOG.md` |
+| Erros e problemas conhecidos | `docs/08_ERROS.md` |
+| Processo de manutenção | `docs/09_MANUTENCAO.md` |
+| Forma de solicitar mudanças | `docs/10_COMO-PEDIR-MUDANCA.md` |
 
 Não atualizar documentos apenas para registrar alterações triviais que não mudem o conhecimento necessário para manutenção do projeto.
 
@@ -292,7 +292,7 @@ Quando houver tempo ou necessidade de evolução do projeto:
 
 Uma IA que atuar no projeto deve:
 
-1. Consultar `00_CONTEXT.md`.
+1. Consultar `docs/00_CONTEXT.md`.
 2. Consultar este documento e os documentos relacionados à tarefa.
 3. Verificar o estado atual do código no GitHub.
 4. Identificar os arquivos afetados antes de propor alterações.

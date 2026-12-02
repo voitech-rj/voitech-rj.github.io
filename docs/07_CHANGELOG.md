@@ -48,6 +48,21 @@ O registro deve ser objetivo e descrever o estado real do projeto. Não registra
 
 ## 4. Histórico
 
+### 2026-11-17 — Migração da Documentação para o Padrão Global Unificado (`docs/`)
+
+#### Alterado
+- **Reorganização documental (`docs/`)**: movidos os 12 arquivos de documentação da raiz para `docs/` (`docs/00_CONTEXT.md` a `docs/10_COMO-PEDIR-MUDANCA.md` + `docs/AUDITORIA.md`), normalizando `04_IDENTIDADE_VISUAL.md` para `docs/04_DESIGN.md`.
+- **Referências internas**: atualizadas 96 referências cruzadas entre os documentos de `docs/` para os novos caminhos e atualizadas a árvore em `docs/02_ARQUITETURA.md` e a seção de documentação em `docs/00_CONTEXT.md`.
+- **Raiz enxuta (`README.md` e `AGENTS.MD`)**: criado `README.md` com índice clicável para `docs/`; `AGENTS.MD` substituído por versão enxuta com regras específicas do website (complementando o protocolo global em `~/.gemini/config/AGENTS.md`); removidos `AGENTS_PTBR.md` e `.agents/skills/explicador-didatico` duplicados localmente.
+
+#### Motivo
+- Alinhar o repositório ao padrão global unificado (`docs/` numerado + raiz limpa) para todos os projetos, eliminando poluição na raiz, duplicação de instruções/skills e garantindo o ciclo automático de leitura e atualização documental.
+
+#### Impacto
+- Zero impacto no código-fonte (`index.html`, `style.css`, `script.js`, `assets/`) ou no deploy estático do GitHub Pages. Conformidade `PADRAO_UNIFICADO` (8/8 do núcleo obrigatório) validada via auditor `project_docs.mjs`.
+
+---
+
 ### 2026-11-17 — Centralização e Snap ao Centro no Mobile (Serviços e Avaliações)
 
 #### Alterado
@@ -554,3 +569,30 @@ Este arquivo deve ser atualizado conforme alterações relevantes sejam realizad
 
 
 
+
+## 2026-12-02 — Melhoria visual do rodapé (mobile-first) e remoção das setas no carrossel de serviços
+
+### Alterado
+- `style.css`:
+  - Reordenação do bloco da marca (`.footer-col-brand`) como âncora inicial (`order: -1`) tanto no mobile quanto no desktop.
+  - Ajuste de proporções do grid do rodapé no desktop (`1.35fr 1fr 1fr 1.15fr`) e espaçamento inferior (`.site-footer` no mobile com `padding-bottom: 4.5rem` e `.footer-bottom-inner` no desktop com `padding-right: 4rem`) para eliminar a sobreposição com o botão flutuante de voltar ao topo.
+- `index.html`:
+  - Remoção dos botões de seta (`#services-prev-btn` e `#services-next-btn`) nos controles do carrossel de serviços (`#services`), mantendo os indicadores de página (bolinhas) no desktop e a experiência de swipe horizontal nativo no mobile.
+  - Verificado que a seção de avaliações (`#social-proof`) já opera sem setas e com swipe horizontal nativo no mobile.
+
+### Motivo
+- Corrigir colisão visual do botão de voltar ao topo com o link de Termos de Serviço, melhorar a hierarquia mobile-first do rodapé e simplificar a navegação do carrossel de serviços.
+
+## 2026-12-02 — Paginação por bolinhas nas avaliações (desktop) e remoção da dica de rolagem
+
+### Alterado
+- `index.html`:
+  - Removida a dica textual `Deslize para o lado para ver mais avaliações →` (`.testimonials-swipe-hint`).
+  - Adicionados os indicadores de página (`.testimonials-carousel-controls` / `.testimonials-dots-container` com 3 `.testimonials-dot`) em `#testimonials-carousel`.
+- `style.css`:
+  - Ocultada a barra de rolagem horizontal em `.testimonials-slider` e estilizados os indicadores `.testimonials-dot` no desktop, ocultando-os no mobile (`<= 767px`) para manter o swipe nativo.
+- `script.js`:
+  - Adicionada a função `initTestimonialsDots()` para sincronizar cliques nas bolinhas e rolagem horizontal da trilha.
+
+### Motivo
+- Substituir a barra de rolagem horizontal no desktop por paginação por bolinhas consistente com a seção de serviços e remover texto redundante de dica de rolagem.

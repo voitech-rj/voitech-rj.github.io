@@ -14,15 +14,15 @@ Este documento deve conter somente problemas realmente identificados no projeto.
 
 Este documento complementa:
 
-- `00_CONTEXT.md` — contexto e regras gerais do projeto;
-- `02_ARQUITETURA.md` — estrutura técnica;
-- `03_DECISOES_TECNICAS.md` — decisões técnicas permanentes;
-- `06_TAREFAS.md` — planejamento e execução das atividades;
-- `07_CHANGELOG.md` — histórico de alterações publicadas.
+- `docs/00_CONTEXT.md` — contexto e regras gerais do projeto;
+- `docs/02_ARQUITETURA.md` — estrutura técnica;
+- `docs/03_DECISOES_TECNICAS.md` — decisões técnicas permanentes;
+- `docs/06_TAREFAS.md` — planejamento e execução das atividades;
+- `docs/07_CHANGELOG.md` — histórico de alterações publicadas.
 
-Um problema identificado durante uma tarefa pode ser registrado aqui e também refletido em `06_TAREFAS.md` quando exigir uma ação futura.
+Um problema identificado durante uma tarefa pode ser registrado aqui e também refletido em `docs/06_TAREFAS.md` quando exigir uma ação futura.
 
-Quando a solução de um erro resultar em uma decisão estrutural ou permanente, a decisão correspondente deve ser registrada em `03_DECISOES_TECNICAS.md`.
+Quando a solução de um erro resultar em uma decisão estrutural ou permanente, a decisão correspondente deve ser registrada em `docs/03_DECISOES_TECNICAS.md`.
 
 ---
 
@@ -105,9 +105,9 @@ Quando um problema for identificado:
 7. Validar a correção em desktop e mobile quando houver impacto visual ou responsivo.
 8. Verificar se funcionalidades existentes continuam funcionando.
 9. Registrar a solução e a validação realizada.
-10. Atualizar `07_CHANGELOG.md` quando a correção resultar em alteração publicada relevante.
-11. Atualizar `06_TAREFAS.md` quando o problema gerar uma tarefa de manutenção ou desenvolvimento.
-12. Atualizar `03_DECISOES_TECNICAS.md` quando a correção estabelecer uma decisão técnica permanente.
+10. Atualizar `docs/07_CHANGELOG.md` quando a correção resultar em alteração publicada relevante.
+11. Atualizar `docs/06_TAREFAS.md` quando o problema gerar uma tarefa de manutenção ou desenvolvimento.
+12. Atualizar `docs/03_DECISOES_TECNICAS.md` quando a correção estabelecer uma decisão técnica permanente.
 
 ---
 
@@ -123,7 +123,7 @@ Antes de considerar uma alteração concluída, devem ser verificadas as funcion
 
 ## 9. Relação com a auditoria
 
-A auditoria prevista em `06_TAREFAS.md` deve servir como uma das principais fontes para a primeira atualização técnica deste documento.
+A auditoria prevista em `docs/06_TAREFAS.md` deve servir como uma das principais fontes para a primeira atualização técnica deste documento.
 
 Durante a auditoria, devem ser avaliados pelo menos:
 

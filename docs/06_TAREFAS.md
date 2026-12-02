@@ -7,7 +7,7 @@
 
 ### Tarefas
 
-- [x] Comparar o conteúdo publicado com `05_CONTEUDO.md` e o código atual.
+- [x] Comparar o conteúdo publicado com `docs/05_CONTEUDO.md` e o código atual.
 - [x] Confirmar o WhatsApp utilizado pelo site: `(21) 99447-2406`.
 - [x] Confirmar a atuação/localização em Niterói/RJ.
 - [x] Confirmar que o site utiliza avaliações Google e identificar a contagem atual.

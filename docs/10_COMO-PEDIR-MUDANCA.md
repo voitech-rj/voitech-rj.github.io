@@ -16,7 +16,7 @@ Não é necessário saber programar ou indicar previamente como a alteração de
 
 Quando a solicitação envolver uma alteração relevante, a IA deve:
 
-1. Consultar `00_CONTEXT.md`.
+1. Consultar `docs/00_CONTEXT.md`.
 2. Consultar a documentação relacionada ao assunto.
 3. Analisar o código atual no GitHub.
 4. Identificar os arquivos provavelmente afetados.
@@ -71,7 +71,7 @@ Exemplo:
 
 > Quero deixar os cards da seção de serviços mais modernos, mantendo a identidade visual atual.
 
-Quando a alteração for relevante, deve ser considerada em conjunto com `04_IDENTIDADE_VISUAL.md` e `09_MANUTENCAO.md`.
+Quando a alteração for relevante, deve ser considerada em conjunto com `docs/04_DESIGN.md` e `docs/09_MANUTENCAO.md`.
 
 ---
 
@@ -245,17 +245,17 @@ Se uma solução exigir uma alteração fora do escopo original, essa alteraçã
 
 | Necessidade | Documento |
 |---|---|
-| Contexto geral e regras do projeto | `00_CONTEXT.md` |
-| Requisitos e objetivos | `01_PRD.md` |
-| Estrutura técnica | `02_ARQUITETURA.md` |
-| Decisões técnicas permanentes | `03_DECISOES_TECNICAS.md` |
-| Identidade visual | `04_IDENTIDADE_VISUAL.md` |
-| Conteúdo publicado | `05_CONTEUDO.md` |
-| Tarefas e planejamento | `06_TAREFAS.md` |
-| Histórico de alterações | `07_CHANGELOG.md` |
-| Problemas conhecidos | `08_ERROS.md` |
-| Processo de manutenção | `09_MANUTENCAO.md` |
-| Como solicitar alterações | `10_COMO-PEDIR-MUDANCA.md` |
+| Contexto geral e regras do projeto | `docs/00_CONTEXT.md` |
+| Requisitos e objetivos | `docs/01_PRD.md` |
+| Estrutura técnica | `docs/02_ARQUITETURA.md` |
+| Decisões técnicas permanentes | `docs/03_DECISOES_TECNICAS.md` |
+| Identidade visual | `docs/04_DESIGN.md` |
+| Conteúdo publicado | `docs/05_CONTEUDO.md` |
+| Tarefas e planejamento | `docs/06_TAREFAS.md` |
+| Histórico de alterações | `docs/07_CHANGELOG.md` |
+| Problemas conhecidos | `docs/08_ERROS.md` |
+| Processo de manutenção | `docs/09_MANUTENCAO.md` |
+| Como solicitar alterações | `docs/10_COMO-PEDIR-MUDANCA.md` |
 
 A documentação relacionada deve ser consultada conforme o tipo de solicitação.
 

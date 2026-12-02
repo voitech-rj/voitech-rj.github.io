@@ -102,7 +102,7 @@ O Footer contém `href="https://www.google.com/maps/..."`, que é um endereço i
 
 #### 3.8 Prova social — conteúdo a validar
 
-Os depoimentos com nomes como Maria Silva, João Pereira, Ana Costa e Carlos Santos aparecem como avaliações reais, mas o próprio documento `05_CONTEUDO.md` os classifica como demonstrativos até confirmação.
+Os depoimentos com nomes como Maria Silva, João Pereira, Ana Costa e Carlos Santos aparecem como avaliações reais, mas o próprio documento `docs/05_CONTEUDO.md` os classifica como demonstrativos até confirmação.
 
 A página também exibe `5,0` e `140 avaliações no Google`.
 
@@ -119,7 +119,7 @@ Há afirmações que exigem validação antes de serem consideradas definitivas,
 - formas de pagamento;
 - serviços descritos no FAQ.
 
-Esses pontos já estão previstos para validação em `05_CONTEUDO.md` e `06_TAREFAS.md`.
+Esses pontos já estão previstos para validação em `docs/05_CONTEUDO.md` e `docs/06_TAREFAS.md`.
 
 ---
 

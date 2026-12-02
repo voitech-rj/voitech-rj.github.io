@@ -624,6 +624,48 @@ document.addEventListener('DOMContentLoaded', () => {
   initHorizontalDragScroll('#testimonials-carousel .testimonials-slider');
 
   // ---------------------------------------------------------------
+  // 10.2 PAGINAÇÃO POR BOLINHAS NAS AVALIAÇÕES (DESKTOP)
+  // ---------------------------------------------------------------
+  // =================================================================
+  // FUNÇÃO: initTestimonialsDots
+  // Objetivo: Sincronizar os indicadores de página (.testimonials-dot)
+  //           com a rolagem horizontal da trilha .testimonials-slider.
+  // Entrada: nenhuma
+  // Retorno: void
+  // =================================================================
+  function initTestimonialsDots() {
+    const slider = document.querySelector('.testimonials-slider');
+    const dots = document.querySelectorAll('.testimonials-dot');
+    if (!slider || !dots.length) return;
+
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        const page = Number(dot.dataset.page || 0);
+        slider.scrollTo({
+          left: page * slider.clientWidth,
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    let rafId = null;
+    slider.addEventListener('scroll', () => {
+      if (rafId) return;
+      rafId = requestAnimationFrame(() => {
+        rafId = null;
+        const pageWidth = slider.clientWidth || 1;
+        const activeIndex = Math.min(
+          dots.length - 1,
+          Math.max(0, Math.round(slider.scrollLeft / pageWidth))
+        );
+        dots.forEach((d, idx) => d.classList.toggle('active', idx === activeIndex));
+      });
+    }, { passive: true });
+  }
+
+  initTestimonialsDots();
+
+  // ---------------------------------------------------------------
   // 11. PRÉ-PREENCHIMENTO DO FORMULÁRIO VIA CARDS DE SERVIÇO
   // ---------------------------------------------------------------
   // Ao clicar em um serviço, preenche os campos do formulário e faz scroll suave

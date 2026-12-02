@@ -436,16 +436,16 @@ Este documento descreve o produto e seus objetivos.
 
 Ele deve ser utilizado em conjunto com:
 
-- `00_CONTEXT.md` — contexto geral e estado do projeto;
-- `02_ARQUITETURA.md` — estrutura técnica;
-- `03_DECISOES_TECNICAS.md` — decisões técnicas permanentes;
-- `04_IDENTIDADE_VISUAL.md` — identidade e sistema visual;
-- `05_CONTEUDO.md` — conteúdo e textos;
-- `06_TAREFAS.md` — tarefas e evolução planejada;
-- `07_CHANGELOG.md` — histórico de alterações;
-- `08_ERROS.md` — problemas conhecidos e soluções;
-- `09_MANUTENCAO.md` — procedimentos de manutenção;
-- `10_COMO-PEDIR-MUDANCA.md` — processo para solicitar alterações.
+- `docs/00_CONTEXT.md` — contexto geral e estado do projeto;
+- `docs/02_ARQUITETURA.md` — estrutura técnica;
+- `docs/03_DECISOES_TECNICAS.md` — decisões técnicas permanentes;
+- `docs/04_DESIGN.md` — identidade e sistema visual;
+- `docs/05_CONTEUDO.md` — conteúdo e textos;
+- `docs/06_TAREFAS.md` — tarefas e evolução planejada;
+- `docs/07_CHANGELOG.md` — histórico de alterações;
+- `docs/08_ERROS.md` — problemas conhecidos e soluções;
+- `docs/09_MANUTENCAO.md` — procedimentos de manutenção;
+- `docs/10_COMO-PEDIR-MUDANCA.md` — processo para solicitar alterações.
 
 A documentação deve ser atualizada conforme o projeto evoluir.
 

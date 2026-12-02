@@ -113,25 +113,21 @@ Alterações diretas no `main` devem ser feitas somente quando forem explicitame
 
 A documentação será construída progressivamente e mantida no próprio repositório. Os documentos podem ser desenvolvidos em chats separados dentro do Projeto no ChatGPT, mas o arquivo correspondente no GitHub é a fonte oficial daquele documento.
 
-### Documentos existentes
-
-- `00_CONTEXT.md` — contexto geral, estado atual e regras fundamentais do projeto.
-- `01_PRD.md` — requisitos, objetivos, público-alvo, proposta de valor, escopo e evolução do produto.
-
-### Estrutura planejada
+### Estrutura ativa em `docs/` (Padrão Global Unificado)
 
 ```text
-00_CONTEXT.md
-01_PRD.md
-02_ARQUITETURA.md
-03_DECISOES_TECNICAS.md
-04_IDENTIDADE_VISUAL.md
-05_CONTEUDO.md
-06_TAREFAS.md
-07_CHANGELOG.md
-08_ERROS.md
-09_MANUTENCAO.md
-10_COMO-PEDIR-MUDANCA.md
+docs/00_CONTEXT.md
+docs/01_PRD.md
+docs/02_ARQUITETURA.md
+docs/03_DECISOES_TECNICAS.md
+docs/04_DESIGN.md
+docs/05_CONTEUDO.md
+docs/06_TAREFAS.md
+docs/07_CHANGELOG.md
+docs/08_ERROS.md
+docs/09_MANUTENCAO.md
+docs/10_COMO-PEDIR-MUDANCA.md
+docs/AUDITORIA.md
 ```
 
 Ao iniciar uma nova etapa de documentação ou desenvolvimento, deve-se consultar este arquivo e os documentos relacionados ao assunto. A existência de um documento deve ser confirmada no GitHub antes de assumir que ele já está disponível.

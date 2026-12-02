@@ -24,8 +24,9 @@ Dependências/recursos externos atuais incluem Google Fonts, Lucide Icons e recu
 ├── .github/
 ├── .vscode/
 ├── assets/
-├── 00_CONTEXT.md
-├── 01_PRD.md
+├── docs/              # Documentação padronizada (00_CONTEXT.md até 10_COMO-PEDIR-MUDANCA.md + AUDITORIA.md)
+├── AGENTS.MD          # Regras específicas do projeto para IA
+├── README.md          # Visão geral e índice de documentação
 ├── index.html
 ├── style.css
 └── script.js
@@ -240,9 +241,9 @@ Mudanças desse tipo devem ser registradas na documentação correspondente.
 
 ## 18. Relação com a documentação
 
-O `00_CONTEXT.md` é o ponto inicial para compreensão geral do projeto.
+O `docs/00_CONTEXT.md` é o ponto inicial para compreensão geral do projeto.
 
-O `01_PRD.md` define o que o produto deve alcançar.
+O `docs/01_PRD.md` define o que o produto deve alcançar.
 
 Este documento define como a implementação está estruturada.
 

@@ -1529,8 +1529,54 @@ a.testimonial-card-premium[href]:focus-visible .google-review-pill {
   border-radius: 9999px;
 }
 
-/* =================================================== */
-/* BANNER DE PROVA SOCIAL GOOGLE (TRUST BAR 1200PX)   */
+/* Controles de Paginação das Avaliações (Desktop) */
+.testimonials-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.75rem;
+}
+
+.testimonials-dots-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.testimonials-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: rgba(20, 22, 27, 0.2);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.testimonials-dot:hover {
+  background-color: rgba(52, 90, 135, 0.55);
+}
+
+.testimonials-dot.active {
+  width: 22px;
+  background-color: #345a87;
+}
+
+.testimonials-slider {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.testimonials-slider::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .testimonials-carousel-controls {
+    display: none;
+  }
+}
 /* =================================================== */
 .social-proof-banner {
   margin: 25px auto 20px auto;
@@ -2065,7 +2111,7 @@ textarea.form-input {
 .site-footer {
   background-color: #0b0d12;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 90px 0 35px 0;
+  padding: 4.5rem 0 2.25rem 0;
   position: relative;
   width: 100%;
   text-align: left;
@@ -2104,7 +2150,7 @@ textarea.form-input {
 
 @media (min-width: 1024px) {
   .footer-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: 1.35fr 1fr 1fr 1.15fr;
     gap: 2.5rem;
   }
 }
@@ -2117,7 +2163,11 @@ textarea.form-input {
   width: 100%;
 }
 
-/* Coluna 4: Marca & Redes */
+/* Coluna 1 (via order): Marca & Redes */
+.footer-col-brand {
+  order: -1;
+}
+
 .footer-brand {
   display: flex;
   align-items: center;
@@ -2377,8 +2427,8 @@ textarea.form-input {
 
 /* Barra Inferior (Sub-Footer) */
 .footer-bottom {
-  margin-top: 4rem;
-  padding-top: 1.75rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
   border-top: 1px solid rgba(255, 255, 255, 0.07);
   width: 100%;
   text-align: left;
@@ -2391,6 +2441,8 @@ textarea.form-input {
   flex-wrap: wrap;
   gap: 1rem;
   width: 100%;
+  padding-right: 4rem;
+  box-sizing: border-box;
   text-align: left;
 }
 
@@ -2433,7 +2485,7 @@ textarea.form-input {
 
 @media (max-width: 767px) {
   .site-footer {
-    padding: 3.5rem 0 2rem 0;
+    padding: 3rem 0 4.5rem 0;
   }
 
   .site-footer .container {
@@ -2581,10 +2633,11 @@ textarea.form-input {
     line-height: var(--leading-normal);
   }
 
-  /* Coluna 4: Marca & Redes no Mobile */
+  /* Coluna 1: Marca & Redes no Mobile */
   .footer-col-brand {
-    margin-top: 1.25rem;
-    padding: 0 0.5rem;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    padding: 0 0.25rem;
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -2643,6 +2696,7 @@ textarea.form-input {
     text-align: left;
     justify-content: flex-start;
     gap: 0.65rem;
+    padding-right: 0;
     width: 100%;
   }
 
