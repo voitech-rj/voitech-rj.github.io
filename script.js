@@ -157,19 +157,13 @@ document.addEventListener('DOMContentLoaded', () => {
       faqItems.forEach(otherItem => {
         otherItem.classList.remove('active');
         const otherBtn = otherItem.querySelector('.faq-question');
-        const otherAnswer = otherItem.querySelector('.faq-answer');
         if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
-        if (otherAnswer) otherAnswer.style.maxHeight = null;
       });
 
-      // Se o item clicado não estava ativo, abre e calcula a altura dinâmica real
-      // Nota didática: O uso de 'scrollHeight' permite transicionar de altura 0 até
-      // o tamanho dinâmico exato do conteúdo via CSS transition, superando a
-      // limitação de animar a propriedade 'height: auto'.
+      // Se o item clicado não estava ativo, abre via classe .active (animado em CSS com interpolate-size)
       if (!isActive) {
         item.classList.add('active');
         questionBtn.setAttribute('aria-expanded', 'true');
-        answer.style.maxHeight = `${answer.scrollHeight}px`;
       }
     });
   });
@@ -195,20 +189,16 @@ document.addEventListener('DOMContentLoaded', () => {
         if (otherCol !== col) {
           otherCol.classList.remove('active');
           const otherBtn = otherCol.querySelector('.footer-accordion-btn');
-          const otherContent = otherCol.querySelector('.footer-accordion-content');
           if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
-          if (otherContent) otherContent.style.maxHeight = null;
         }
       });
 
       if (!isActive) {
         col.classList.add('active');
         btn.setAttribute('aria-expanded', 'true');
-        content.style.maxHeight = `${content.scrollHeight}px`;
       } else {
         col.classList.remove('active');
         btn.setAttribute('aria-expanded', 'false');
-        content.style.maxHeight = null;
       }
     });
   });
@@ -219,9 +209,7 @@ document.addEventListener('DOMContentLoaded', () => {
       footerAccordions.forEach(col => {
         col.classList.remove('active');
         const btn = col.querySelector('.footer-accordion-btn');
-        const content = col.querySelector('.footer-accordion-content');
         if (btn) btn.setAttribute('aria-expanded', 'false');
-        if (content) content.style.maxHeight = null;
       });
     }
   });

@@ -48,6 +48,23 @@ O registro deve ser objetivo e descrever o estado real do projeto. Não registra
 
 ## 4. Histórico
 
+### 2026-12-07 — Hero Enxuto e Acordeões com Animação Nativa (`interpolate-size`)
+
+#### Alterado
+- **Hero (`index.html`)**: removido o parágrafo `.hero-desc` do bloco de texto do banner; a tagline passou a ocupar uma única linha (`Atendimento especializado em Niterói.`), mantendo o destaque visual de `.hero-tagline-sub`.
+- **Acordeão do FAQ (`style.css`, `script.js`)**: substituída a animação por `max-height` calculado em JS por `block-size` animada nativamente via `interpolate-size: allow-keywords` no `:root` e `block-size: auto` em `.faq-item.active .faq-answer`, dispensando medições de `scrollHeight`.
+- **Acordeão do rodapé mobile (`style.css`, `script.js`)**: mesma migração para `block-size` animada por classe `.active`, removendo os ajustes inline de altura no JS.
+- **Acessibilidade de movimento (`style.css`)**: adicionadas regras `@media (prefers-reduced-motion: reduce)` desativando a transição dos acordeões.
+- **Formatação (`index.html`, `style.css`, `script.js`)**: reindentação e reflow de atributos decorrentes da execução da skill de orientação web moderna (sem mudança de comportamento).
+
+#### Motivo
+- Reduzir a densidade de texto do Hero e modernizar os acordeões com recurso nativo de CSS, eliminando lógica imperativa de medição de altura no JavaScript e respeitando a preferência do usuário por menos movimento.
+
+#### Impacto
+- Hero mais direto, com CTA em evidência. FAQ e acordeão do rodapé seguem abrindo/fechando com a mesma transição, agora com menos código JS; navegadores sem suporte a `interpolate-size` exibem abertura instantânea, sem quebra funcional.
+
+---
+
 ### 2026-11-17 — Migração da Documentação para o Padrão Global Unificado (`docs/`)
 
 #### Alterado

@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,7 +9,7 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TCZ5ENEQ9M"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
 
     gtag('config', 'G-TCZ5ENEQ9M');
@@ -16,10 +17,10 @@
 
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
     })(window, document, "clarity", "script", "y7ye0ys0d6");
   </script>
 
@@ -39,17 +40,20 @@
   <!-- 2. FOLHA DE ESTILOS TIPOGRÁFICA OFICIAL -->
   <!-- ----------------------------------------------------------- -->
   <!-- Nota didática: Carrega explicitamente os pesos 400, 500, 600, 700, 900 de Roboto, evitando síntese artificial de faux-bold, além de Roboto Mono para metadados e números tabulares -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&family=Roboto+Mono:wght@400;500;600&display=swap" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&family=Roboto+Mono:wght@400;500;600&display=swap" />
 
   <link rel="icon" href="./assets/voitechrj-logo.png" type="image/png" />
   <link rel="stylesheet" href="style.css" />
   <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
   <header>
     <div class="container header-content">
       <a href="#hero" class="logo-container" aria-label="Voltar ao início">
-        <div class="header-logo-wrapper"><img src="./assets/voitechrj-logo.png" alt="voitechrj" class="header-logo-img" /></div>
+        <div class="header-logo-wrapper"><img src="./assets/voitechrj-logo.png" alt="voitechrj"
+            class="header-logo-img" /></div>
         <span class="logo-text">voitechrj</span>
       </a>
       <nav class="desktop-nav" aria-label="Navegação principal">
@@ -60,7 +64,8 @@
         <a href="#faq" data-scroll="faq" class="nav-link">Dúvidas</a>
         <a href="#booking" data-scroll="booking" class="nav-link nav-cta">Solicitar atendimento</a>
       </nav>
-      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav"><i id="menu-icon" data-lucide="menu"></i></button>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false"
+        aria-controls="mobile-nav"><i id="menu-icon" data-lucide="menu"></i></button>
     </div>
     <div id="mobile-nav" class="mobile-nav">
       <div class="mobile-nav-content">
@@ -73,838 +78,1141 @@
       </div>
     </div>
   </header>
-    <!-- HERO - BANNER WITH RIGHT-SIDE IMAGE CAROUSEL (DNK Style) -->
-    <section id="hero" class="hero hero-banner-overlay">
-      <div class="hero-banner-bg-solid"></div>
-      <div class="hero-banner-visual">
-        <div class="hero-banner-slider" id="hero-banner-slider">
-          <img src="./assets/gallery-2.jpg" alt="Montagem de PC Gamer Branco" class="hero-banner-slide active" />
-          <img src="./assets/gallery-1.jpg" alt="Montagem & Cable Management - PC Gamer Preto" class="hero-banner-slide" />
-        </div>
-        <div class="hero-banner-fade"></div>
+  <!-- HERO - BANNER WITH RIGHT-SIDE IMAGE CAROUSEL (DNK Style) -->
+  <section id="hero" class="hero hero-banner-overlay">
+    <div class="hero-banner-bg-solid"></div>
+    <div class="hero-banner-visual">
+      <div class="hero-banner-slider" id="hero-banner-slider">
+        <img src="./assets/gallery-2.jpg" alt="Montagem de PC Gamer Branco" class="hero-banner-slide active" />
+        <img src="./assets/gallery-1.jpg" alt="Montagem & Cable Management - PC Gamer Preto"
+          class="hero-banner-slide" />
       </div>
-      <div class="container hero-container-banner">
-        <div class="hero-text-banner fade-in-left">
-          <p class="hero-tagline">Atendimento especializado<br><span class="hero-tagline-sub">em Niterói.</span></p>
-          <h1 class="hero-title">Manutenção de informática com clareza e confiança.</h1>
-          <p class="hero-desc">Manutenção, limpeza, formatação, upgrades e montagens completas para computadores e notebooks. Entre em contato e explique o que está acontecendo com seu equipamento.</p>
-          <div class="hero-banner-actions">
-            <button data-scroll="booking" class="btn-hero-banner-cta">Solicitar atendimento <i data-lucide="arrow-right" class="icon-md"></i></button>
-          </div>
+      <div class="hero-banner-fade"></div>
+    </div>
+    <div class="container hero-container-banner">
+      <div class="hero-text-banner fade-in-left">
+        <p class="hero-tagline">Atendimento especializado <span class="hero-tagline-sub">em Niterói.</span></p>
+        <h1 class="hero-title">Manutenção de informática com clareza e confiança.</h1>
+        <div class="hero-banner-actions">
+          <button data-scroll="booking" class="btn-hero-banner-cta">Solicitar atendimento <i data-lucide="arrow-right"
+              class="icon-md"></i></button>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- SERVIÇOS -->
-    <section id="services" class="services">
-      <div class="container">
-        <div class="section-header fade-in-up">
-          <h2 class="section-title">Serviços</h2>
-          <p class="section-subtitle">Montagem e otimização para computadores e notebooks.</p>
-        </div>
+  <!-- SERVIÇOS -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <h2 class="section-title">Serviços</h2>
+        <p class="section-subtitle">Montagem e otimização para computadores e notebooks.</p>
+      </div>
 
-        <div class="services-carousel-wrapper" id="services-carousel">
-          <!-- Slide Container -->
-          <div class="services-slider">
-            <!-- PÁGINA 1 (Serviços 1 a 4) -->
-            <div class="services-page active" data-page="0">
-              <div class="services-grid-2x2">
-                <!-- 1. Montagem e Cable Management -->
-                <div class="service-card-clean fade-in-up" data-service="Montagem e Cable Management" data-equipment="Computador">
-                  <div class="service-card-body">
-                    <h3 class="service-card-title">Montagem e Cable Management</h3>
-                    <p class="service-card-desc">Montagem completa do zero com auxílio na escolha de peças, ou organização profissional e eficiente do seu setup.</p>
-                    <a href="#booking" class="service-card-link" data-service="Montagem e Cable Management" data-equipment="Computador">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
-                  </div>
-                  <div class="service-card-img-wrap">
-                    <img src="./assets/service-montagem.jpg" alt="Montagem e Cable Management" loading="lazy" />
-                  </div>
+      <div class="services-carousel-wrapper" id="services-carousel">
+        <!-- Slide Container -->
+        <div class="services-slider">
+          <!-- PÁGINA 1 (Serviços 1 a 4) -->
+          <div class="services-page active" data-page="0">
+            <div class="services-grid-2x2">
+              <!-- 1. Montagem e Cable Management -->
+              <div class="service-card-clean fade-in-up" data-service="Montagem e Cable Management"
+                data-equipment="Computador">
+                <div class="service-card-body">
+                  <h3 class="service-card-title">Montagem e Cable Management</h3>
+                  <p class="service-card-desc">Montagem completa do zero com auxílio na escolha de peças, ou organização
+                    profissional e eficiente do seu setup.</p>
+                  <a href="#booking" class="service-card-link" data-service="Montagem e Cable Management"
+                    data-equipment="Computador">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
                 </div>
-
-                <!-- 2. Limpeza + Pasta Térmica -->
-                <div class="service-card-clean fade-in-up delay-100" data-service="Limpeza + Pasta Térmica">
-                  <div class="service-card-body">
-                    <h3 class="service-card-title">Limpeza + Pasta Térmica</h3>
-                    <p class="service-card-desc">Manutenção térmica especializada para manter baixas temperaturas, prevenir travamentos e aumentar a vida útil do hardware.</p>
-                    <a href="#booking" class="service-card-link" data-service="Limpeza + Pasta Térmica">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
-                  </div>
-                  <div class="service-card-img-wrap">
-                    <img src="./assets/service-pasta-termica.jpg" alt="Limpeza + Pasta Térmica" loading="lazy" />
-                  </div>
-                </div>
-
-                <!-- 3. Formatação Completa -->
-                <div class="service-card-clean fade-in-up delay-200" data-service="Formatação Completa">
-                  <div class="service-card-body">
-                    <h3 class="service-card-title">Formatação Completa</h3>
-                    <p class="service-card-desc">Instalação limpa do Windows/SO, configuração de drivers mais recentes e pacote de programas essenciais para máxima velocidade.</p>
-                    <a href="#booking" class="service-card-link" data-service="Formatação Completa">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
-                  </div>
-                  <div class="service-card-img-wrap">
-                    <img src="./assets/service-formatacao.jpg" alt="Formatação Completa" loading="lazy" />
-                  </div>
-                </div>
-
-                <!-- 4. Limpeza de Hardware [Notebook] -->
-                <div class="service-card-clean fade-in-up delay-300" data-service="Limpeza de Notebook" data-equipment="Notebook">
-                  <div class="service-card-body">
-                    <h3 class="service-card-title">Limpeza de Notebook</h3>
-                    <p class="service-card-desc">Desmontagem minuciosa com desobstrução de coolers e dissipadores, evitando superaquecimento e ruídos excessivos.</p>
-                    <a href="#booking" class="service-card-link" data-service="Limpeza de Notebook" data-equipment="Notebook">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
-                  </div>
-                  <div class="service-card-img-wrap">
-                    <img src="./assets/service-limpeza-notebook.jpg" alt="Limpeza de Notebook" loading="lazy" />
-                  </div>
+                <div class="service-card-img-wrap">
+                  <img src="./assets/service-montagem.jpg" alt="Montagem e Cable Management" loading="lazy" />
                 </div>
               </div>
-            </div>
 
-            <!-- PÁGINA 2 (Serviços 5 a 8) -->
-            <div class="services-page" data-page="1">
-              <div class="services-grid-2x2">
-                <!-- 5. Limpeza de Hardware [Desktop] -->
-                <div class="service-card-clean" data-service="Limpeza de Desktop" data-equipment="Computador">
-                  <div class="service-card-body">
-                    <h3 class="service-card-title">Limpeza de Desktop</h3>
-                    <p class="service-card-desc">Higienização preventiva e profunda de ventoinhas, componentes internos, fonte e gabinete contra poeira acumulada e oxidação.</p>
-                    <a href="#booking" class="service-card-link" data-service="Limpeza de Desktop" data-equipment="Computador">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
-                  </div>
-                  <div class="service-card-img-wrap">
-                    <img src="./assets/service-limpeza-desktop.jpg" alt="Limpeza de Desktop" loading="lazy" />
-                  </div>
+              <!-- 2. Limpeza + Pasta Térmica -->
+              <div class="service-card-clean fade-in-up delay-100" data-service="Limpeza + Pasta Térmica">
+                <div class="service-card-body">
+                  <h3 class="service-card-title">Limpeza + Pasta Térmica</h3>
+                  <p class="service-card-desc">Manutenção térmica especializada para manter baixas temperaturas,
+                    prevenir travamentos e aumentar a vida útil do hardware.</p>
+                  <a href="#booking" class="service-card-link" data-service="Limpeza + Pasta Térmica">Solicitar serviço
+                    <i data-lucide="arrow-right" class="icon-sm"></i></a>
                 </div>
-
-                <!-- 6. Reparo de Sistema -->
-                <div class="service-card-clean" data-service="Reparo de Sistema">
-                  <div class="service-card-body">
-                    <h3 class="service-card-title">Reparo de Sistema</h3>
-                    <p class="service-card-desc">Diagnóstico preciso e recuperação de falhas críticas de boot, telas azuis, lentidão extrema e erros corrompidos do sistema operacional.</p>
-                    <a href="#booking" class="service-card-link" data-service="Reparo de Sistema">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
-                  </div>
-                  <div class="service-card-img-wrap">
-                    <img src="./assets/service-reparo-sistema.png" alt="Reparo de Sistema" loading="lazy" />
-                  </div>
+                <div class="service-card-img-wrap">
+                  <img src="./assets/service-pasta-termica.jpg" alt="Limpeza + Pasta Térmica" loading="lazy" />
                 </div>
+              </div>
 
-                <!-- 7. Instalação de SSD c/ S.O. -->
-                <div class="service-card-clean" data-service="Instalação de SSD c/ S.O.">
-                  <div class="service-card-body">
-                    <h3 class="service-card-title">Instalação de SSD c/ S.O.</h3>
-                    <p class="service-card-desc">Substituição do disco rígido tradicional (HD) por SSD de alta velocidade, deixando o computador até 10x mais rápido no dia a dia.</p>
-                    <a href="#booking" class="service-card-link" data-service="Instalação de SSD c/ S.O.">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
-                  </div>
-                  <div class="service-card-img-wrap">
-                    <img src="./assets/service-ssd.png" alt="Instalação de SSD c/ S.O." loading="lazy" />
-                  </div>
+              <!-- 3. Formatação Completa -->
+              <div class="service-card-clean fade-in-up delay-200" data-service="Formatação Completa">
+                <div class="service-card-body">
+                  <h3 class="service-card-title">Formatação Completa</h3>
+                  <p class="service-card-desc">Instalação limpa do Windows/SO, configuração de drivers mais recentes e
+                    pacote de programas essenciais para máxima velocidade.</p>
+                  <a href="#booking" class="service-card-link" data-service="Formatação Completa">Solicitar serviço <i
+                      data-lucide="arrow-right" class="icon-sm"></i></a>
                 </div>
+                <div class="service-card-img-wrap">
+                  <img src="./assets/service-formatacao.jpg" alt="Formatação Completa" loading="lazy" />
+                </div>
+              </div>
 
-                <!-- 8. Backup de Arquivos -->
-                <div class="service-card-clean" data-service="Backup de Arquivos">
-                  <div class="service-card-body">
-                    <h3 class="service-card-title">Backup de Arquivos</h3>
-                    <p class="service-card-desc">Cópia, migração e preservação com total sigilo e segurança dos seus arquivos pessoais, documentos e fotos em nova unidade ou nuvem.</p>
-                    <a href="#booking" class="service-card-link" data-service="Backup de Arquivos">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
-                  </div>
-                  <div class="service-card-img-wrap">
-                    <img src="./assets/service-backup.jpg" alt="Backup de Arquivos" loading="lazy" />
-                  </div>
+              <!-- 4. Limpeza de Hardware [Notebook] -->
+              <div class="service-card-clean fade-in-up delay-300" data-service="Limpeza de Notebook"
+                data-equipment="Notebook">
+                <div class="service-card-body">
+                  <h3 class="service-card-title">Limpeza de Notebook</h3>
+                  <p class="service-card-desc">Desmontagem minuciosa com desobstrução de coolers e dissipadores,
+                    evitando superaquecimento e ruídos excessivos.</p>
+                  <a href="#booking" class="service-card-link" data-service="Limpeza de Notebook"
+                    data-equipment="Notebook">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
+                </div>
+                <div class="service-card-img-wrap">
+                  <img src="./assets/service-limpeza-notebook.jpg" alt="Limpeza de Notebook" loading="lazy" />
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Controles do Carrossel -->
-          <div class="services-carousel-controls">
-            <div class="services-dots-container" id="services-dots">
-              <button class="services-dot active" data-page="0" aria-label="Ir para página 1"></button>
-              <button class="services-dot" data-page="1" aria-label="Ir para página 2"></button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DIFERENCIAIS -->
-    <section id="features" class="features">
-      <div class="container">
-        <div class="section-header fade-in-up">
-          <h2 class="section-title">Diferenciais</h2>
-          <p class="section-subtitle">Transparência, agilidade e atendimento focado na melhor solução.</p>
-        </div>
-        <div class="features-grid">
-          <div class="feature-card fade-in-up">
-            <div class="feature-icon-wrapper"><i data-lucide="shield-check"></i></div>
-            <h3 class="feature-title">Transparência Total</h3>
-            <p class="feature-desc">Explicamos o diagnóstico antes de qualquer ação, sem surpresas ou intervenções desnecessárias.</p>
-          </div>
-          <div class="feature-card fade-in-up delay-100">
-            <div class="feature-icon-wrapper"><i data-lucide="zap"></i></div>
-            <h3 class="feature-title">Rapidez e Eficiência</h3>
-            <p class="feature-desc">Prazos ágeis com foco em devolver seu equipamento pronto para uso o mais rápido possível.</p>
-          </div>
-          <div class="feature-card fade-in-up delay-200">
-            <div class="feature-icon-wrapper"><i data-lucide="badge-dollar-sign"></i></div>
-            <h3 class="feature-title">Custo-Benefício Real</h3>
-            <p class="feature-desc">Avaliação honesta sobre a viabilidade e o melhor retorno antes de realizar o serviço.</p>
-          </div>
-          <div class="feature-card fade-in-up delay-300">
-            <div class="feature-icon-wrapper"><i data-lucide="message-circle"></i></div>
-            <h3 class="feature-title">Atendimento Ágil</h3>
-            <p class="feature-desc">Comunicação rápida e prática via WhatsApp, com triagem eficiente e suporte focado no seu equipamento.</p>
-          </div>
-          <div class="feature-card fade-in-up delay-400">
-            <div class="feature-icon-wrapper"><i data-lucide="check-circle-2"></i></div>
-            <h3 class="feature-title">Garantia do Serviço</h3>
-            <p class="feature-desc">Tranquilidade e segurança com acompanhamento técnico dedicado e garantia focada no serviço executado.</p>
-          </div>
-          <div class="feature-card fade-in-up delay-500">
-            <div class="feature-icon-wrapper"><i data-lucide="cpu"></i></div>
-            <h3 class="feature-title">Orientação em Peças</h3>
-            <p class="feature-desc">Auxílio técnico transparente na escolha e compra dos componentes ideais para o seu setup.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- AVALIAÇÕES (PROVA SOCIAL) -->
-    <section id="social-proof" class="social-proof">
-      <div class="container">
-        <div class="section-header fade-in-up">
-          <h2 class="section-title">Avaliações de Clientes</h2>
-          <p class="section-subtitle">Depoimentos 100% reais de quem confia na Voitechrj para cuidar dos seus equipamentos.</p>
-        </div>
-
-        <div class="testimonials-carousel-wrapper" id="testimonials-carousel">
-          <div class="testimonials-slider">
-                <!-- 1. Anna Clara -->
-                <a href="https://maps.app.goo.gl/J1a1xvNEcavE8uqz8" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium fade-in-up" aria-label="Abrir avaliação real de Anna Clara no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-purple">AC</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Anna Clara</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Excelente profissional! Montou meu PC com muito cuidado, atenção e capricho. Foi super atencioso, explicou tudo direitinho e tirou todas as minhas dúvidas durante o processo. O PC ficou perfeito, muito bem montado e funcionando sem nenhum problema. Dá pra perceber que ele realmente entende do que faz e trabalha com muita responsabilidade. Recomendo demais o trabalho dele! 👏🏻💜"</p>
-                  </div>
-                </a>
-
-                <!-- 2. Julio Orlando -->
-                <a href="https://maps.app.goo.gl/oWcKWn6gjd9YgEiR8" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium fade-in-up delay-100" aria-label="Abrir avaliação real de Julio Orlando no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-blue">JO</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Julio Orlando</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Profissional super atencioso, enviando vídeos e fotos do serviço a todo momento, preço excelente e resolveu o problema do meu notebook em 1 dia, recomendo o serviço!"</p>
-                  </div>
-                </a>
-
-                <!-- 3. Thiago Lauriano -->
-                <a href="https://maps.app.goo.gl/6iPka6SK8VKkKxHd9" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium fade-in-up delay-100" aria-label="Abrir avaliação real de Thiago Lauriano no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-teal">TL</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Thiago Lauriano</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Achei que tinha perdido todos os meus dados. Na voitech fui bem atendido, com rapidez, clareza, segurança e profissionalismo. Super recomendo para todos principalmente pelo fator humano. Parabéns pela competência. Meu pc está melhor que um novo de fábrica."</p>
-                  </div>
-                </a>
-
-                <!-- 4. Fernando Souza -->
-                <a href="https://maps.app.goo.gl/VsAC9NSwbz6VyYH86" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium fade-in-up delay-200" aria-label="Abrir avaliação real de Fernando Souza no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-amber">FS</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Fernando Souza</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Muito eficiente ótimo profissional um cara q faz o serviço e explica as coisas e n inventa coisinhas pra almentar a mão de obra super recomendo"</p>
-                  </div>
-                </a>
-
-                <!-- 5. Matheus Fiaux -->
-                <a href="https://maps.app.goo.gl/PNJgrVQSkZQpjXwd8" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium fade-in-up delay-200" aria-label="Abrir avaliação real de Matheus Fiaux no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-emerald">MF</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Matheus Fiaux</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Excepcional! Recebeu uma bomba relógio e entregou um notebook de linha. Tudo dentro de um prazo ótimo e com valor sem igual. Recomendo o serviço a todos!"</p>
-                  </div>
-                </a>
-
-                <!-- 6. Raisa Beatriz -->
-                <a href="https://maps.app.goo.gl/QG4JSpkh8MgCA7Zx6" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium fade-in-up delay-300" aria-label="Abrir avaliação real de Raisa Beatriz no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-rose">RB</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Raisa Beatriz</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"O Ivo é muito atencioso e solícito. Tirou minhas dúvidas e deu sugestões sobre como evitar que o problema aconteça novamente, e quando fui buscar meu notebook estava todo embrulhado. Dá prazer de trabalhar com profissionais capacitados como ele."</p>
-                  </div>
-                </a>
-
-                <!-- 7. Giles -->
-                <a href="https://maps.app.goo.gl/9GU2wogyzymMfqqCA" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Giles no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-indigo">GI</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Giles</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Extremamente profissional!<br>O que precisa ser dito p esclarecer o cliente leigo (eu) é dito com riqueza de detalhes.<br>Pontual, responsável, compre com o combinado entre as partes.<br>Recomendo."</p>
-                  </div>
-                </a>
-
-                <!-- 8. Alberto Figuerêdo -->
-                <a href="https://maps.app.goo.gl/oRfqQMPKAFzTeqT27" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Alberto Figuerêdo no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-cyan">AF</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Alberto Figuerêdo</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Serviço de primeira, fui muito bem atendido com paciência e rapidez sem igual.<br>Meu notebook guerreirinho vai ter mais uma meia vida graças ao teclado renovado, que agora está funcionando direitinho (e de alguma forma melhor que o original?? kkkkk)"</p>
-                  </div>
-                </a>
-
-                <!-- 9. Fernanda Pacheco -->
-                <a href="https://maps.app.goo.gl/oqbAsXJ3UJmh4AL16" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Fernanda Pacheco no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-orange">FP</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Fernanda Pacheco</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Ótimo atendimento, respostas rápidas, deixou meu notebook mais rápido e fez a formatação que eu queria. Preço justo, recomendo!"</p>
-                  </div>
-                </a>
-
-                <!-- 10. Marcelo Teixeira -->
-                <a href="https://maps.app.goo.gl/YAw2WRbXpLpTSvENA" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Marcelo Teixeira no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-sky">MT</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Marcelo Teixeira</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Hoje eu vi que existe pessoas corretas e diginas gostei muito da pessoa e do que ele fez na limpeza do PC do meu filho foi feito um trabalho perfeito você está de parabéns sr Ivo"</p>
-                  </div>
-                </a>
-
-                <!-- 11. Bruno Cruz -->
-                <a href="https://maps.app.goo.gl/tCm5UDgJbkmxnQ89A" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Bruno Cruz no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-violet">BC</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Bruno Cruz</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Super camarada e me ajudou muito, quando eu pensei que não tinha mais jeito de consertar ele fez o possível e o impossível para me ajudar deixou meu Notbook da forma que eu queria e muito rápido."</p>
-                  </div>
-                </a>
-
-                <!-- 12. Franciso Vallitutto -->
-                <a href="https://maps.app.goo.gl/ePFbWzJG6b836hPA9" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Franciso Vallitutto no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-emerald">FV</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Franciso Vallitutto</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Fui muito bem servido pelo profissional Ivo. Notei que ele é bastante detalhista e isso me agradou muito.<br>Estou muito satisfeito com o serviço que ele fez no meu computador.<br>Eu recomendo sem medo. Inclusive vou agradecer a pessoa que me indicou o Ivo."</p>
-                  </div>
-                </a>
-
-                <!-- 13. Maíra Cardoso -->
-                <a href="https://maps.app.goo.gl/ortBjiyGXnreDdYM9" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Maíra Cardoso no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-pink">MC</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Maíra Cardoso</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"O Ivo foi muito atencioso, resolveu rapidamente o meu problema. Podem confiar de olhos fechados! E o valor foi muito justo. :)"</p>
-                  </div>
-                </a>
-
-                <!-- 14. Debora Ribeiro -->
-                <a href="https://maps.app.goo.gl/AqX2rAnwq3Dte4Ee7" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Debora Ribeiro no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-rose">DR</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Debora Ribeiro</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Trabalho sensacional!!<br>Ótimo profissional, com o preço super justo e resolveu meu problema super rápido. Não tem como dar menos que 5 estrelas."</p>
-                  </div>
-                </a>
-
-                <!-- 15. FABRICIO JOTHA -->
-                <a href="https://maps.app.goo.gl/5Hs8TMuWYN7gzeTY6" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de FABRICIO JOTHA no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-blue">FJ</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">FABRICIO JOTHA</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Fui super bem atendido, o Ivo resolveu meu problema em muito pouco tempo. Conversamos e logo tivemos as soluções. Ótima empresa. Com certeza continuarei com seus serviços. Grande abraço e muito obrigado."</p>
-                  </div>
-                </a>
-
-                <!-- 16. Nier Leite -->
-                <a href="https://maps.app.goo.gl/5Pks3Dz8T4SVFHuT8" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Nier Leite no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-teal">NL</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Nier Leite</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Foi a primeira vez e confesso que fiquei muito satisfeito com tudo. Do atendimento a solução do problema, o valor pago pelo serviço foi altamente compensador. Obrigado Ivo vc é 10."</p>
-                  </div>
-                </a>
-
-                <!-- 17. Julia Peres -->
-                <a href="https://maps.app.goo.gl/6faLz6uC6uyCjtRJA" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Julia Peres no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-purple">JP</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Julia Peres</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Ótimo profissional. Extremamente competente, entende muito bem de tudo, explica muito bem e foi super rápido. Nota 10!!!"</p>
-                  </div>
-                </a>
-
-                <!-- 18. Jefferson Cabral -->
-                <a href="https://maps.app.goo.gl/FiP9mHGEwCXvjftK9" target="_blank" rel="noopener noreferrer" class="testimonial-card-premium" aria-label="Abrir avaliação real de Jefferson Cabral no Google Maps">
-                  <div class="testimonial-card-top">
-                    <div class="testimonial-user-info">
-                      <div class="testimonial-avatar avatar-amber">JC</div>
-                      <div class="testimonial-meta">
-                        <div class="testimonial-name-row">
-                          <h3 class="testimonial-author-name">Jefferson Cabral</h3>
-                          <span class="verified-badge" title="Avaliação pública verificada no Google"><i data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
-                        </div>
-                        <div class="testimonial-stars-gold">
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                          <i data-lucide="star" class="icon-star-filled"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="google-review-pill">
-                      <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
-                      <span>Google</span>
-                    </div>
-                  </div>
-                  <div class="testimonial-body-quote">
-                    <p>"Atendimento top demais, serviço muito bem feito! Super indico para todos! Preço justo!"</p>
-                  </div>
-                </a>
-          </div>
-
-          <!-- Controles do Carrossel de Avaliações (Desktop) -->
-          <div class="testimonials-carousel-controls">
-            <div class="testimonials-dots-container" id="testimonials-dots">
-              <button class="testimonials-dot active" data-page="0" aria-label="Ir para página 1 de avaliações"></button>
-              <button class="testimonials-dot" data-page="1" aria-label="Ir para página 2 de avaliações"></button>
-              <button class="testimonials-dot" data-page="2" aria-label="Ir para página 3 de avaliações"></button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SEÇÃO DUPLA: DÚVIDAS FREQUENTES (ESQUERDA) + SOLICITAR ATENDIMENTO (DIREITA) -->
-    <section id="contact-faq" class="contact-faq-section">
-      <div class="container">
-        <div class="contact-faq-panel fade-in-up">
-          <div class="contact-faq-grid">
-            
-            <!-- COLUNA ESQUERDA: DÚVIDAS FREQUENTES -->
-            <div id="faq" class="faq-column">
-              <div class="column-header">
-                <h2 class="section-title">Dúvidas Frequentes</h2>
-                <p class="section-subtitle-left">Informações práticas sobre atendimento, prazos, orçamento e pagamento.</p>
+          <!-- PÁGINA 2 (Serviços 5 a 8) -->
+          <div class="services-page" data-page="1">
+            <div class="services-grid-2x2">
+              <!-- 5. Limpeza de Hardware [Desktop] -->
+              <div class="service-card-clean" data-service="Limpeza de Desktop" data-equipment="Computador">
+                <div class="service-card-body">
+                  <h3 class="service-card-title">Limpeza de Desktop</h3>
+                  <p class="service-card-desc">Higienização preventiva e profunda de ventoinhas, componentes internos,
+                    fonte e gabinete contra poeira acumulada e oxidação.</p>
+                  <a href="#booking" class="service-card-link" data-service="Limpeza de Desktop"
+                    data-equipment="Computador">Solicitar serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
+                </div>
+                <div class="service-card-img-wrap">
+                  <img src="./assets/service-limpeza-desktop.jpg" alt="Limpeza de Desktop" loading="lazy" />
+                </div>
               </div>
-              
-              <div class="faq-list">
-                <div class="faq-item">
-                  <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-1"><span>Quais tipos de serviços vocês oferecem?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
-                  <div class="faq-answer" id="faq-ans-1"><div class="faq-answer-inner">Realizamos manutenção completa em computadores e notebooks: montagem e cable management do zero, limpeza profunda, troca de pasta térmica de alta performance, formatação, recuperação de sistema, upgrades de SSD/RAM e backup de arquivos.</div></div>
+
+              <!-- 6. Reparo de Sistema -->
+              <div class="service-card-clean" data-service="Reparo de Sistema">
+                <div class="service-card-body">
+                  <h3 class="service-card-title">Reparo de Sistema</h3>
+                  <p class="service-card-desc">Diagnóstico preciso e recuperação de falhas críticas de boot, telas
+                    azuis, lentidão extrema e erros corrompidos do sistema operacional.</p>
+                  <a href="#booking" class="service-card-link" data-service="Reparo de Sistema">Solicitar serviço <i
+                      data-lucide="arrow-right" class="icon-sm"></i></a>
                 </div>
-                <div class="faq-item">
-                  <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-2"><span>Quanto tempo demora?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
-                  <div class="faq-answer" id="faq-ans-2"><div class="faq-answer-inner">O prazo padrão é de até 24 horas. O serviço pode ficar pronto antes. Casos que exigem mais tempo, peças ou avaliação específica são combinados diretamente com o cliente.</div></div>
+                <div class="service-card-img-wrap">
+                  <img src="./assets/service-reparo-sistema.png" alt="Reparo de Sistema" loading="lazy" />
                 </div>
-                <div class="faq-item">
-                  <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-3"><span>Como funciona o orçamento e a avaliação?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
-                  <div class="faq-answer" id="faq-ans-3"><div class="faq-answer-inner">Antes de realizar qualquer serviço, avaliamos o equipamento e explicamos o problema e a solução recomendada. Quando houver necessidade de uma análise técnica mais detalhada, poderá ser aplicada uma taxa de diagnóstico, informada previamente ao cliente. A avaliação não obriga a contratação do serviço.</div></div>
+              </div>
+
+              <!-- 7. Instalação de SSD c/ S.O. -->
+              <div class="service-card-clean" data-service="Instalação de SSD c/ S.O.">
+                <div class="service-card-body">
+                  <h3 class="service-card-title">Instalação de SSD c/ S.O.</h3>
+                  <p class="service-card-desc">Substituição do disco rígido tradicional (HD) por SSD de alta velocidade,
+                    deixando o computador até 10x mais rápido no dia a dia.</p>
+                  <a href="#booking" class="service-card-link" data-service="Instalação de SSD c/ S.O.">Solicitar
+                    serviço <i data-lucide="arrow-right" class="icon-sm"></i></a>
                 </div>
-                <div class="faq-item">
-                  <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-4"><span>Quais são as formas de pagamento?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
-                  <div class="faq-answer" id="faq-ans-4"><div class="faq-answer-inner">Preferencialmente PIX. Também aceitamos crédito ou débito pela maquininha Ton, com juros/taxas da operação repassados ao cliente. Transferência bancária e dinheiro também podem ser utilizados. No atendimento presencial, o pagamento ocorre após a conclusão e antes da devolução do equipamento.</div></div>
+                <div class="service-card-img-wrap">
+                  <img src="./assets/service-ssd.png" alt="Instalação de SSD c/ S.O." loading="lazy" />
                 </div>
-                <div class="faq-item">
-                  <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-5"><span>Vocês atendem a domicílio?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
-                  <div class="faq-answer" id="faq-ans-5"><div class="faq-answer-inner">Não como modalidade padrão. O atendimento presencial é realizado no endereço de atendimento, mediante agendamento prévio. O atendimento remoto pode ser realizado em casos específicos, conforme avaliação.</div></div>
+              </div>
+
+              <!-- 8. Backup de Arquivos -->
+              <div class="service-card-clean" data-service="Backup de Arquivos">
+                <div class="service-card-body">
+                  <h3 class="service-card-title">Backup de Arquivos</h3>
+                  <p class="service-card-desc">Cópia, migração e preservação com total sigilo e segurança dos seus
+                    arquivos pessoais, documentos e fotos em nova unidade ou nuvem.</p>
+                  <a href="#booking" class="service-card-link" data-service="Backup de Arquivos">Solicitar serviço <i
+                      data-lucide="arrow-right" class="icon-sm"></i></a>
                 </div>
-                <div class="faq-item">
-                  <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-6"><span>Vocês têm loja física?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
-                  <div class="faq-answer" id="faq-ans-6"><div class="faq-answer-inner">Não operamos como loja de rua aberta ao público. O endereço em Niterói/RJ é destinado à entrega e retirada de equipamentos mediante agendamento prévio.</div></div>
-                </div>
-                <div class="faq-item">
-                  <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-7"><span>Qual é a garantia do serviço?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
-                  <div class="faq-answer" id="faq-ans-7"><div class="faq-answer-inner">O suporte e a garantia cobrem o serviço técnico efetivamente executado. Caso note qualquer anomalia diretamente relacionada à manutenção realizada, entre em contato para reavaliação. Novas falhas em outros componentes, alterações posteriores, vírus ou mau uso não caracterizam garantia do serviço anterior.</div></div>
-                </div>
-                <div class="faq-item">
-                  <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-8"><span>Como funciona quando é necessária uma peça?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
-                  <div class="faq-answer" id="faq-ans-8"><div class="faq-answer-inner">A Voitechrj não mantém estoque de peças como regra. Quando necessário, o cliente é orientado a comprar a peça e levá-la ao atendimento ou solicitar que o vendedor entregue diretamente no endereço.</div></div>
+                <div class="service-card-img-wrap">
+                  <img src="./assets/service-backup.jpg" alt="Backup de Arquivos" loading="lazy" />
                 </div>
               </div>
             </div>
+          </div>
+        </div>
 
-            <!-- COLUNA DIREITA: SOLICITAR ATENDIMENTO -->
-            <div id="booking" class="booking-column">
-              <div class="column-header">
-                <h2 class="section-title">Solicitar Atendimento</h2>
-                <p class="section-subtitle-left">Envie algumas informações para iniciar o contato pelo WhatsApp. O envio não confirma horário nem a execução do serviço.</p>
+        <!-- Controles do Carrossel -->
+        <div class="services-carousel-controls">
+          <div class="services-dots-container" id="services-dots">
+            <button class="services-dot active" data-page="0" aria-label="Ir para página 1"></button>
+            <button class="services-dot" data-page="1" aria-label="Ir para página 2"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <h2 class="section-title">Diferenciais</h2>
+        <p class="section-subtitle">Transparência, agilidade e atendimento focado na melhor solução.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card fade-in-up">
+          <div class="feature-icon-wrapper"><i data-lucide="shield-check"></i></div>
+          <h3 class="feature-title">Transparência Total</h3>
+          <p class="feature-desc">Explicamos o diagnóstico antes de qualquer ação, sem surpresas ou intervenções
+            desnecessárias.</p>
+        </div>
+        <div class="feature-card fade-in-up delay-100">
+          <div class="feature-icon-wrapper"><i data-lucide="zap"></i></div>
+          <h3 class="feature-title">Rapidez e Eficiência</h3>
+          <p class="feature-desc">Prazos ágeis com foco em devolver seu equipamento pronto para uso o mais rápido
+            possível.</p>
+        </div>
+        <div class="feature-card fade-in-up delay-200">
+          <div class="feature-icon-wrapper"><i data-lucide="badge-dollar-sign"></i></div>
+          <h3 class="feature-title">Custo-Benefício Real</h3>
+          <p class="feature-desc">Avaliação honesta sobre a viabilidade e o melhor retorno antes de realizar o serviço.
+          </p>
+        </div>
+        <div class="feature-card fade-in-up delay-300">
+          <div class="feature-icon-wrapper"><i data-lucide="message-circle"></i></div>
+          <h3 class="feature-title">Atendimento Ágil</h3>
+          <p class="feature-desc">Comunicação rápida e prática via WhatsApp, com triagem eficiente e suporte focado no
+            seu equipamento.</p>
+        </div>
+        <div class="feature-card fade-in-up delay-400">
+          <div class="feature-icon-wrapper"><i data-lucide="check-circle-2"></i></div>
+          <h3 class="feature-title">Garantia do Serviço</h3>
+          <p class="feature-desc">Tranquilidade e segurança com acompanhamento técnico dedicado e garantia focada no
+            serviço executado.</p>
+        </div>
+        <div class="feature-card fade-in-up delay-500">
+          <div class="feature-icon-wrapper"><i data-lucide="cpu"></i></div>
+          <h3 class="feature-title">Orientação em Peças</h3>
+          <p class="feature-desc">Auxílio técnico transparente na escolha e compra dos componentes ideais para o seu
+            setup.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÕES (PROVA SOCIAL) -->
+  <section id="social-proof" class="social-proof">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <h2 class="section-title">Avaliações de Clientes</h2>
+        <p class="section-subtitle">Depoimentos 100% reais de quem confia na Voitechrj para cuidar dos seus
+          equipamentos.</p>
+      </div>
+
+      <div class="testimonials-carousel-wrapper" id="testimonials-carousel">
+        <div class="testimonials-slider">
+          <!-- 1. Anna Clara -->
+          <a href="https://maps.app.goo.gl/J1a1xvNEcavE8uqz8" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium fade-in-up" aria-label="Abrir avaliação real de Anna Clara no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-purple">AC</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Anna Clara</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
               </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Excelente profissional! Montou meu PC com muito cuidado, atenção e capricho. Foi super atencioso,
+                explicou tudo direitinho e tirou todas as minhas dúvidas durante o processo. O PC ficou perfeito, muito
+                bem montado e funcionando sem nenhum problema. Dá pra perceber que ele realmente entende do que faz e
+                trabalha com muita responsabilidade. Recomendo demais o trabalho dele! 👏🏻💜"</p>
+            </div>
+          </a>
 
-              <form id="booking-form" class="booking-form">
-                <div class="form-row">
-                  <div class="form-group">
-                    <label for="firstName" class="form-label">Nome <span class="required-indicator">*</span></label>
-                    <input type="text" id="firstName" name="firstName" required class="form-input" placeholder="Seu nome" />
+          <!-- 2. Julio Orlando -->
+          <a href="https://maps.app.goo.gl/oWcKWn6gjd9YgEiR8" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium fade-in-up delay-100"
+            aria-label="Abrir avaliação real de Julio Orlando no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-blue">JO</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Julio Orlando</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
                   </div>
-                  <div class="form-group">
-                    <label for="lastName" class="form-label">Sobrenome <span class="required-indicator">*</span></label>
-                    <input type="text" id="lastName" name="lastName" required class="form-input" placeholder="Seu sobrenome" />
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
                   </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Profissional super atencioso, enviando vídeos e fotos do serviço a todo momento, preço excelente e
+                resolveu o problema do meu notebook em 1 dia, recomendo o serviço!"</p>
+            </div>
+          </a>
+
+          <!-- 3. Thiago Lauriano -->
+          <a href="https://maps.app.goo.gl/6iPka6SK8VKkKxHd9" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium fade-in-up delay-100"
+            aria-label="Abrir avaliação real de Thiago Lauriano no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-teal">TL</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Thiago Lauriano</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Achei que tinha perdido todos os meus dados. Na voitech fui bem atendido, com rapidez, clareza,
+                segurança e profissionalismo. Super recomendo para todos principalmente pelo fator humano. Parabéns pela
+                competência. Meu pc está melhor que um novo de fábrica."</p>
+            </div>
+          </a>
+
+          <!-- 4. Fernando Souza -->
+          <a href="https://maps.app.goo.gl/VsAC9NSwbz6VyYH86" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium fade-in-up delay-200"
+            aria-label="Abrir avaliação real de Fernando Souza no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-amber">FS</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Fernando Souza</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Muito eficiente ótimo profissional um cara q faz o serviço e explica as coisas e n inventa coisinhas
+                pra almentar a mão de obra super recomendo"</p>
+            </div>
+          </a>
+
+          <!-- 5. Matheus Fiaux -->
+          <a href="https://maps.app.goo.gl/PNJgrVQSkZQpjXwd8" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium fade-in-up delay-200"
+            aria-label="Abrir avaliação real de Matheus Fiaux no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-emerald">MF</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Matheus Fiaux</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Excepcional! Recebeu uma bomba relógio e entregou um notebook de linha. Tudo dentro de um prazo ótimo
+                e com valor sem igual. Recomendo o serviço a todos!"</p>
+            </div>
+          </a>
+
+          <!-- 6. Raisa Beatriz -->
+          <a href="https://maps.app.goo.gl/QG4JSpkh8MgCA7Zx6" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium fade-in-up delay-300"
+            aria-label="Abrir avaliação real de Raisa Beatriz no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-rose">RB</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Raisa Beatriz</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"O Ivo é muito atencioso e solícito. Tirou minhas dúvidas e deu sugestões sobre como evitar que o
+                problema aconteça novamente, e quando fui buscar meu notebook estava todo embrulhado. Dá prazer de
+                trabalhar com profissionais capacitados como ele."</p>
+            </div>
+          </a>
+
+          <!-- 7. Giles -->
+          <a href="https://maps.app.goo.gl/9GU2wogyzymMfqqCA" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Giles no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-indigo">GI</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Giles</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Extremamente profissional!<br>O que precisa ser dito p esclarecer o cliente leigo (eu) é dito com
+                riqueza de detalhes.<br>Pontual, responsável, compre com o combinado entre as partes.<br>Recomendo."</p>
+            </div>
+          </a>
+
+          <!-- 8. Alberto Figuerêdo -->
+          <a href="https://maps.app.goo.gl/oRfqQMPKAFzTeqT27" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Alberto Figuerêdo no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-cyan">AF</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Alberto Figuerêdo</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Serviço de primeira, fui muito bem atendido com paciência e rapidez sem igual.<br>Meu notebook
+                guerreirinho vai ter mais uma meia vida graças ao teclado renovado, que agora está funcionando
+                direitinho (e de alguma forma melhor que o original?? kkkkk)"</p>
+            </div>
+          </a>
+
+          <!-- 9. Fernanda Pacheco -->
+          <a href="https://maps.app.goo.gl/oqbAsXJ3UJmh4AL16" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Fernanda Pacheco no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-orange">FP</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Fernanda Pacheco</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Ótimo atendimento, respostas rápidas, deixou meu notebook mais rápido e fez a formatação que eu
+                queria. Preço justo, recomendo!"</p>
+            </div>
+          </a>
+
+          <!-- 10. Marcelo Teixeira -->
+          <a href="https://maps.app.goo.gl/YAw2WRbXpLpTSvENA" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Marcelo Teixeira no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-sky">MT</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Marcelo Teixeira</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Hoje eu vi que existe pessoas corretas e diginas gostei muito da pessoa e do que ele fez na limpeza do
+                PC do meu filho foi feito um trabalho perfeito você está de parabéns sr Ivo"</p>
+            </div>
+          </a>
+
+          <!-- 11. Bruno Cruz -->
+          <a href="https://maps.app.goo.gl/tCm5UDgJbkmxnQ89A" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Bruno Cruz no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-violet">BC</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Bruno Cruz</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Super camarada e me ajudou muito, quando eu pensei que não tinha mais jeito de consertar ele fez o
+                possível e o impossível para me ajudar deixou meu Notbook da forma que eu queria e muito rápido."</p>
+            </div>
+          </a>
+
+          <!-- 12. Franciso Vallitutto -->
+          <a href="https://maps.app.goo.gl/ePFbWzJG6b836hPA9" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Franciso Vallitutto no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-emerald">FV</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Franciso Vallitutto</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Fui muito bem servido pelo profissional Ivo. Notei que ele é bastante detalhista e isso me agradou
+                muito.<br>Estou muito satisfeito com o serviço que ele fez no meu computador.<br>Eu recomendo sem medo.
+                Inclusive vou agradecer a pessoa que me indicou o Ivo."</p>
+            </div>
+          </a>
+
+          <!-- 13. Maíra Cardoso -->
+          <a href="https://maps.app.goo.gl/ortBjiyGXnreDdYM9" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Maíra Cardoso no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-pink">MC</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Maíra Cardoso</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"O Ivo foi muito atencioso, resolveu rapidamente o meu problema. Podem confiar de olhos fechados! E o
+                valor foi muito justo. :)"</p>
+            </div>
+          </a>
+
+          <!-- 14. Debora Ribeiro -->
+          <a href="https://maps.app.goo.gl/AqX2rAnwq3Dte4Ee7" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Debora Ribeiro no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-rose">DR</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Debora Ribeiro</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Trabalho sensacional!!<br>Ótimo profissional, com o preço super justo e resolveu meu problema super
+                rápido. Não tem como dar menos que 5 estrelas."</p>
+            </div>
+          </a>
+
+          <!-- 15. FABRICIO JOTHA -->
+          <a href="https://maps.app.goo.gl/5Hs8TMuWYN7gzeTY6" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de FABRICIO JOTHA no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-blue">FJ</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">FABRICIO JOTHA</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Fui super bem atendido, o Ivo resolveu meu problema em muito pouco tempo. Conversamos e logo tivemos
+                as soluções. Ótima empresa. Com certeza continuarei com seus serviços. Grande abraço e muito obrigado."
+              </p>
+            </div>
+          </a>
+
+          <!-- 16. Nier Leite -->
+          <a href="https://maps.app.goo.gl/5Pks3Dz8T4SVFHuT8" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Nier Leite no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-teal">NL</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Nier Leite</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Foi a primeira vez e confesso que fiquei muito satisfeito com tudo. Do atendimento a solução do
+                problema, o valor pago pelo serviço foi altamente compensador. Obrigado Ivo vc é 10."</p>
+            </div>
+          </a>
+
+          <!-- 17. Julia Peres -->
+          <a href="https://maps.app.goo.gl/6faLz6uC6uyCjtRJA" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Julia Peres no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-purple">JP</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Julia Peres</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Ótimo profissional. Extremamente competente, entende muito bem de tudo, explica muito bem e foi super
+                rápido. Nota 10!!!"</p>
+            </div>
+          </a>
+
+          <!-- 18. Jefferson Cabral -->
+          <a href="https://maps.app.goo.gl/FiP9mHGEwCXvjftK9" target="_blank" rel="noopener noreferrer"
+            class="testimonial-card-premium" aria-label="Abrir avaliação real de Jefferson Cabral no Google Maps">
+            <div class="testimonial-card-top">
+              <div class="testimonial-user-info">
+                <div class="testimonial-avatar avatar-amber">JC</div>
+                <div class="testimonial-meta">
+                  <div class="testimonial-name-row">
+                    <h3 class="testimonial-author-name">Jefferson Cabral</h3>
+                    <span class="verified-badge" title="Avaliação pública verificada no Google"><i
+                        data-lucide="check-circle" class="icon-xs"></i> Verificada</span>
+                  </div>
+                  <div class="testimonial-stars-gold">
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                    <i data-lucide="star" class="icon-star-filled"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="google-review-pill">
+                <svg class="google-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.35 24 12 24z" />
+                  <path fill="#FBBC05"
+                    d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z" />
+                  <path fill="#EA4335"
+                    d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                </svg>
+                <span>Google</span>
+              </div>
+            </div>
+            <div class="testimonial-body-quote">
+              <p>"Atendimento top demais, serviço muito bem feito! Super indico para todos! Preço justo!"</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Controles do Carrossel de Avaliações (Desktop) -->
+        <div class="testimonials-carousel-controls">
+          <div class="testimonials-dots-container" id="testimonials-dots">
+            <button class="testimonials-dot active" data-page="0" aria-label="Ir para página 1 de avaliações"></button>
+            <button class="testimonials-dot" data-page="1" aria-label="Ir para página 2 de avaliações"></button>
+            <button class="testimonials-dot" data-page="2" aria-label="Ir para página 3 de avaliações"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DUPLA: DÚVIDAS FREQUENTES (ESQUERDA) + SOLICITAR ATENDIMENTO (DIREITA) -->
+  <section id="contact-faq" class="contact-faq-section">
+    <div class="container">
+      <div class="contact-faq-panel fade-in-up">
+        <div class="contact-faq-grid">
+
+          <!-- COLUNA ESQUERDA: DÚVIDAS FREQUENTES -->
+          <div id="faq" class="faq-column">
+            <div class="column-header">
+              <h2 class="section-title">Dúvidas Frequentes</h2>
+              <p class="section-subtitle-left">Informações práticas sobre atendimento, prazos, orçamento e pagamento.
+              </p>
+            </div>
+
+            <div class="faq-list">
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-1"><span>Quais tipos de
+                    serviços vocês oferecem?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                <div class="faq-answer" id="faq-ans-1">
+                  <div class="faq-answer-inner">Realizamos manutenção completa em computadores e notebooks: montagem e
+                    cable management do zero, limpeza profunda, troca de pasta térmica de alta performance, formatação,
+                    recuperação de sistema, upgrades de SSD/RAM e backup de arquivos.</div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-2"><span>Quanto tempo
+                    demora?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                <div class="faq-answer" id="faq-ans-2">
+                  <div class="faq-answer-inner">O prazo padrão é de até 24 horas. O serviço pode ficar pronto antes.
+                    Casos que exigem mais tempo, peças ou avaliação específica são combinados diretamente com o cliente.
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-3"><span>Como funciona o
+                    orçamento e a avaliação?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                <div class="faq-answer" id="faq-ans-3">
+                  <div class="faq-answer-inner">Antes de realizar qualquer serviço, avaliamos o equipamento e explicamos
+                    o problema e a solução recomendada. Quando houver necessidade de uma análise técnica mais detalhada,
+                    poderá ser aplicada uma taxa de diagnóstico, informada previamente ao cliente. A avaliação não
+                    obriga a contratação do serviço.</div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-4"><span>Quais são as formas
+                    de pagamento?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                <div class="faq-answer" id="faq-ans-4">
+                  <div class="faq-answer-inner">Preferencialmente PIX. Também aceitamos crédito ou débito pela
+                    maquininha Ton, com juros/taxas da operação repassados ao cliente. Transferência bancária e dinheiro
+                    também podem ser utilizados. No atendimento presencial, o pagamento ocorre após a conclusão e antes
+                    da devolução do equipamento.</div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-5"><span>Vocês atendem a
+                    domicílio?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                <div class="faq-answer" id="faq-ans-5">
+                  <div class="faq-answer-inner">Não como modalidade padrão. O atendimento presencial é realizado no
+                    endereço de atendimento, mediante agendamento prévio. O atendimento remoto pode ser realizado em
+                    casos específicos, conforme avaliação.</div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-6"><span>Vocês têm loja
+                    física?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                <div class="faq-answer" id="faq-ans-6">
+                  <div class="faq-answer-inner">Não operamos como loja de rua aberta ao público. O endereço em
+                    Niterói/RJ é destinado à entrega e retirada de equipamentos mediante agendamento prévio.</div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-7"><span>Qual é a garantia do
+                    serviço?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                <div class="faq-answer" id="faq-ans-7">
+                  <div class="faq-answer-inner">O suporte e a garantia cobrem o serviço técnico efetivamente executado.
+                    Caso note qualquer anomalia diretamente relacionada à manutenção realizada, entre em contato para
+                    reavaliação. Novas falhas em outros componentes, alterações posteriores, vírus ou mau uso não
+                    caracterizam garantia do serviço anterior.</div>
+                </div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-8"><span>Como funciona quando
+                    é necessária uma peça?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                <div class="faq-answer" id="faq-ans-8">
+                  <div class="faq-answer-inner">A Voitechrj não mantém estoque de peças como regra. Quando necessário, o
+                    cliente é orientado a comprar a peça e levá-la ao atendimento ou solicitar que o vendedor entregue
+                    diretamente no endereço.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- COLUNA DIREITA: SOLICITAR ATENDIMENTO -->
+          <div id="booking" class="booking-column">
+            <div class="column-header">
+              <h2 class="section-title">Solicitar Atendimento</h2>
+              <p class="section-subtitle-left">Envie algumas informações para iniciar o contato pelo WhatsApp. O envio
+                não confirma horário nem a execução do serviço.</p>
+            </div>
+
+            <form id="booking-form" class="booking-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName" class="form-label">Nome <span class="required-indicator">*</span></label>
+                  <input type="text" id="firstName" name="firstName" required class="form-input"
+                    placeholder="Seu nome" />
                 </div>
                 <div class="form-group">
-                  <label for="equipment" class="form-label">Equipamento</label>
-                  <select id="equipment" name="equipment" required class="form-input">
-                    <option value="">Selecione</option>
-                    <option value="Computador">Computador</option>
-                    <option value="Notebook">Notebook</option>
-                  </select>
+                  <label for="lastName" class="form-label">Sobrenome <span class="required-indicator">*</span></label>
+                  <input type="text" id="lastName" name="lastName" required class="form-input"
+                    placeholder="Seu sobrenome" />
                 </div>
-                <div class="form-group">
-                  <label for="summary" class="form-label">O que está acontecendo?</label>
-                  <textarea id="summary" name="summary" rows="4" required class="form-input" placeholder="Descreva brevemente o problema ou serviço que precisa."></textarea>
-                </div>
-                <div class="form-group">
-                  <label for="started" class="form-label">Quando começou? <span>(se souber)</span></label>
-                  <input type="text" id="started" name="started" class="form-input" placeholder="Ex.: hoje, há 3 dias, não sei informar" />
-                </div>
-                <div>
-                  <button type="submit" class="btn-primary btn-submit"><i data-lucide="message-circle" class="icon-md"></i>Iniciar atendimento via WhatsApp</button>
-                  <p class="form-hint">O WhatsApp será aberto para você revisar e enviar a mensagem para (21) 99447-2406.</p>
-                </div>
-              </form>
-            </div>
-
+              </div>
+              <div class="form-group">
+                <label for="equipment" class="form-label">Equipamento</label>
+                <select id="equipment" name="equipment" required class="form-input">
+                  <option value="">Selecione</option>
+                  <option value="Computador">Computador</option>
+                  <option value="Notebook">Notebook</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="summary" class="form-label">O que está acontecendo?</label>
+                <textarea id="summary" name="summary" rows="4" required class="form-input"
+                  placeholder="Descreva brevemente o problema ou serviço que precisa."></textarea>
+              </div>
+              <div class="form-group">
+                <label for="started" class="form-label">Quando começou? <span>(se souber)</span></label>
+                <input type="text" id="started" name="started" class="form-input"
+                  placeholder="Ex.: hoje, há 3 dias, não sei informar" />
+              </div>
+              <div>
+                <button type="submit" class="btn-primary btn-submit"><i data-lucide="message-circle"
+                    class="icon-md"></i>Iniciar atendimento via WhatsApp</button>
+                <p class="form-hint">O WhatsApp será aberto para você revisar e enviar a mensagem para (21) 99447-2406.
+                </p>
+              </div>
+            </form>
           </div>
+
         </div>
       </div>
-    </section>
+    </div>
+  </section>
   </main>
   <footer class="site-footer" id="site-footer">
     <div class="container">
@@ -965,7 +1273,8 @@
                 </a>
               </li>
               <li class="footer-contact-item footer-contact-item-location">
-                <a href="https://www.google.com/maps/search/?api=1&query=Condominio+7+de+Setembro+Fonseca+Niteroi+RJ" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+                <a href="https://www.google.com/maps/search/?api=1&query=Condominio+7+de+Setembro+Fonseca+Niteroi+RJ"
+                  target="_blank" rel="noopener noreferrer" class="contact-link-row">
                   <i data-lucide="map-pin" class="icon-sm footer-contact-icon"></i>
                   <span>Niterói, RJ</span>
                 </a>
@@ -984,15 +1293,26 @@
             <span class="footer-brand-name">voitechrj</span>
           </div>
           <p class="footer-desc">
-            Manutenção especializada em computadores e notebooks com transparência, precisão técnica e agilidade em Niterói/RJ.
+            Manutenção especializada em computadores e notebooks com transparência, precisão técnica e agilidade em
+            Niterói/RJ.
           </p>
           <div class="footer-socials">
-            <a href="https://www.instagram.com/voitechrj" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram da Voitechrj">
-              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 1 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+            <a href="https://www.instagram.com/voitechrj" target="_blank" rel="noopener noreferrer"
+              class="footer-social-btn" aria-label="Instagram da Voitechrj">
+              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 1 1 16 11.37z"></path>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+              </svg>
               <span>Instagram</span>
             </a>
-            <a href="https://www.facebook.com/voitechrj/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook da Voitechrj">
-              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1 1v3z"></path></svg>
+            <a href="https://www.facebook.com/voitechrj/" target="_blank" rel="noopener noreferrer"
+              class="footer-social-btn" aria-label="Facebook da Voitechrj">
+              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1 1v3z"></path>
+              </svg>
               <span>Facebook</span>
             </a>
           </div>
@@ -1023,22 +1343,31 @@
         <button class="modal-close" aria-label="Fechar modal de privacidade">&times;</button>
       </div>
       <div class="modal-body">
-        <p>A <strong>Voitechrj</strong> preza pela transparência, privacidade e segurança dos seus clientes e visitantes. Esta política descreve como as informações são tratadas ao utilizar este website.</p>
-        
+        <p>A <strong>Voitechrj</strong> preza pela transparência, privacidade e segurança dos seus clientes e
+          visitantes. Esta política descreve como as informações são tratadas ao utilizar este website.</p>
+
         <p class="font-semibold">1. Coleta e Finalidade dos Dados</p>
-        <p>Os dados solicitados no formulário de contato (nome, sobrenome, tipo de equipamento, relato do problema e quando começou) são fornecidos voluntariamente por você. Eles têm como única finalidade compor uma mensagem inicial de triagem para iniciar o atendimento direto via WhatsApp.</p>
-        
+        <p>Os dados solicitados no formulário de contato (nome, sobrenome, tipo de equipamento, relato do problema e
+          quando começou) são fornecidos voluntariamente por você. Eles têm como única finalidade compor uma mensagem
+          inicial de triagem para iniciar o atendimento direto via WhatsApp.</p>
+
         <p class="font-semibold">2. Ausência de Armazenamento em Servidores</p>
-        <p>Este website é puramente estático e <strong>não possui banco de dados próprio</strong> nem armazena as informações preenchidas em formulários. Ao clicar para enviar, as informações são transferidas diretamente para o aplicativo do WhatsApp do seu dispositivo para dar início à conversa.</p>
-        
+        <p>Este website é puramente estático e <strong>não possui banco de dados próprio</strong> nem armazena as
+          informações preenchidas em formulários. Ao clicar para enviar, as informações são transferidas diretamente
+          para o aplicativo do WhatsApp do seu dispositivo para dar início à conversa.</p>
+
         <p class="font-semibold">3. Cookies e Rastreamento</p>
-        <p>Não utilizamos cookies de rastreamento invasivo, publicidade comportamental ou ferramentas de perfilamento de dados.</p>
-        
+        <p>Não utilizamos cookies de rastreamento invasivo, publicidade comportamental ou ferramentas de perfilamento de
+          dados.</p>
+
         <p class="font-semibold">4. Serviços e Links Externos</p>
-        <p>O site contém links para serviços de terceiros (como WhatsApp, Google Maps, Google Avaliações, Instagram e Facebook) e recursos de fontes/ícones. Ao interagir com esses serviços, o tratamento de dados passa a ser regido pelas respectivas políticas de privacidade de cada plataforma.</p>
-        
+        <p>O site contém links para serviços de terceiros (como WhatsApp, Google Maps, Google Avaliações, Instagram e
+          Facebook) e recursos de fontes/ícones. Ao interagir com esses serviços, o tratamento de dados passa a ser
+          regido pelas respectivas políticas de privacidade de cada plataforma.</p>
+
         <p class="font-semibold">5. Contato sobre Privacidade</p>
-        <p>Caso tenha qualquer dúvida sobre o tratamento de informações ou queira solicitar esclarecimentos, entre em contato pelo e-mail oficial: <a href="mailto:voitechrj@gmail.com">voitechrj@gmail.com</a>.</p>
+        <p>Caso tenha qualquer dúvida sobre o tratamento de informações ou queira solicitar esclarecimentos, entre em
+          contato pelo e-mail oficial: <a href="mailto:voitechrj@gmail.com">voitechrj@gmail.com</a>.</p>
       </div>
     </div>
   </div>
@@ -1054,37 +1383,57 @@
         <button class="modal-close" aria-label="Fechar modal de termos">&times;</button>
       </div>
       <div class="modal-body">
-        <p>Ao solicitar serviços à <strong>Voitechrj</strong>, você concorda com as condições e diretrizes operacionais descritas abaixo:</p>
-        
+        <p>Ao solicitar serviços à <strong>Voitechrj</strong>, você concorda com as condições e diretrizes operacionais
+          descritas abaixo:</p>
+
         <p class="font-semibold">1. Solicitação de Atendimento e Triagem</p>
-        <p>O preenchimento e envio do formulário no site funciona como triagem inicial e início de contato pelo WhatsApp. O envio não representa, por si só, agendamento automático de horário ou garantia imediata de execução do serviço.</p>
-        
+        <p>O preenchimento e envio do formulário no site funciona como triagem inicial e início de contato pelo
+          WhatsApp. O envio não representa, por si só, agendamento automático de horário ou garantia imediata de
+          execução do serviço.</p>
+
         <p class="font-semibold">2. Avaliação Técnica e Orçamento</p>
-        <p>Antes de qualquer intervenção, o equipamento é avaliado e o orçamento é apresentado para aprovação do cliente. A avaliação técnica inicial não é cobrada como regra. Caso a análise exija procedimentos extraordinários ou mais demorados, eventual taxa de diagnóstico será informada previamente e, sendo o serviço aprovado, poderá ser abatida do valor total.</p>
-        
+        <p>Antes de qualquer intervenção, o equipamento é avaliado e o orçamento é apresentado para aprovação do
+          cliente. A avaliação técnica inicial não é cobrada como regra. Caso a análise exija procedimentos
+          extraordinários ou mais demorados, eventual taxa de diagnóstico será informada previamente e, sendo o serviço
+          aprovado, poderá ser abatida do valor total.</p>
+
         <p class="font-semibold">3. Desmontagem para Diagnóstico</p>
-        <p>Quando a identificação do defeito exigir a desmontagem interna do equipamento e o serviço final não for aprovado, o equipamento poderá ser devolvido desmontado ou parcialmente montado. Essa condição é comunicada antes do procedimento.</p>
-        
+        <p>Quando a identificação do defeito exigir a desmontagem interna do equipamento e o serviço final não for
+          aprovado, o equipamento poderá ser devolvido desmontado ou parcialmente montado. Essa condição é comunicada
+          antes do procedimento.</p>
+
         <p class="font-semibold">4. Peças e Componentes</p>
-        <p>A Voitechrj não comercializa peças nem mantém estoque de componentes. Quando for necessária a substituição ou upgrade de hardware, o cliente recebe orientação técnica para a compra direta junto a fornecedores/lojas de sua preferência. A garantia sobre os componentes físicos é fornecida pelo fabricante ou vendedor da peça.</p>
-        
+        <p>A Voitechrj não comercializa peças nem mantém estoque de componentes. Quando for necessária a substituição ou
+          upgrade de hardware, o cliente recebe orientação técnica para a compra direta junto a fornecedores/lojas de
+          sua preferência. A garantia sobre os componentes físicos é fornecida pelo fabricante ou vendedor da peça.</p>
+
         <p class="font-semibold">5. Prazos de Execução</p>
-        <p>O prazo padrão para a maioria dos serviços é de <strong>até 24 horas</strong> a partir da entrega do equipamento e aprovação do orçamento. Serviços mais complexos ou que dependam da entrega de peças compradas pelo cliente terão prazos combinados individualmente.</p>
-        
+        <p>O prazo padrão para a maioria dos serviços é de <strong>até 24 horas</strong> a partir da entrega do
+          equipamento e aprovação do orçamento. Serviços mais complexos ou que dependam da entrega de peças compradas
+          pelo cliente terão prazos combinados individualmente.</p>
+
         <p class="font-semibold">6. Garantia e Responsabilidade pelos Serviços</p>
-        <p>A garantia aplica-se exclusivamente ao serviço técnico efetivamente executado e acordado com o cliente. Qualquer comportamento anômalo diretamente relacionado à manutenção realizada deve ser comunicado para reavaliação técnica. A garantia não cobre novas falhas em componentes não relacionados, desgaste natural, avarias por mau uso, quedas, contato com líquidos, vírus/softwares instalados posteriormente ou intervenção técnica de terceiros.</p>
-        
+        <p>A garantia aplica-se exclusivamente ao serviço técnico efetivamente executado e acordado com o cliente.
+          Qualquer comportamento anômalo diretamente relacionado à manutenção realizada deve ser comunicado para
+          reavaliação técnica. A garantia não cobre novas falhas em componentes não relacionados, desgaste natural,
+          avarias por mau uso, quedas, contato com líquidos, vírus/softwares instalados posteriormente ou intervenção
+          técnica de terceiros.</p>
+
         <p class="font-semibold">7. Pagamento e Retirada</p>
-        <p>O pagamento é realizado após a conclusão do serviço e antes da devolução/retirada do equipamento. Aceitamos Pix (forma preferencial), cartões de crédito e débito via maquininha Ton (com taxas de parcelamento informadas previamente), transferência bancária e dinheiro.</p>
+        <p>O pagamento é realizado após a conclusão do serviço e antes da devolução/retirada do equipamento. Aceitamos
+          Pix (forma preferencial), cartões de crédito e débito via maquininha Ton (com taxas de parcelamento informadas
+          previamente), transferência bancária e dinheiro.</p>
       </div>
     </div>
   </div>
 
   <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">
-    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="m18 15-6-6-6 6"/>
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m18 15-6-6-6 6" />
     </svg>
   </button>
   <script src="script.js"></script>
 </body>
+
 </html>

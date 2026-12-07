@@ -9,6 +9,7 @@
 // 1. VARIÁVEIS DE TEMA (DESIGN TOKENS & ESCALA TIPOGRÁFICA)
 // --------------------------------------------------------------- */
 :root {
+  interpolate-size: allow-keywords;
   /* Paleta Cromática Institucional */
   --color-primary: #034694;
   --color-primary-hover: #023675;
@@ -28,30 +29,50 @@
   --font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   /* Escala Tipográfica Modular (Harmonic Type Ramp) */
-  --text-2xs: 0.75rem;    /* 12px - Notas legais e sub-legendas */
-  --text-xs: 0.8125rem;   /* 13px - Badges técnicas, metadados e tags */
-  --text-sm: 0.875rem;    /* 14px - Descrições secundárias, links e labels */
-  --text-base: 1rem;      /* 16px - Piso padrão de legibilidade (WCAG body floor) */
-  --text-md: 1.0625rem;   /* 17px - Parágrafos de abertura (lead prose) */
-  --text-lg: 1.125rem;    /* 18px - Subtítulos e títulos de cards */
-  --text-xl: 1.25rem;     /* 20px - Títulos modais e cabeçalhos intermediários */
-  --text-2xl: 1.5rem;     /* 24px - Destaques médios */
-  --text-3xl: 1.875rem;   /* 30px - Títulos de seção (mobile) */
-  --text-4xl: 2.25rem;    /* 36px - Títulos de seção (desktop) e Hero (mobile) */
-  --text-5xl: 2.75rem;    /* 44px - Hero display (tablet) */
-  --text-6xl: 3.25rem;    /* 52px - Hero display (desktop) */
+  --text-2xs: 0.75rem;
+  /* 12px - Notas legais e sub-legendas */
+  --text-xs: 0.8125rem;
+  /* 13px - Badges técnicas, metadados e tags */
+  --text-sm: 0.875rem;
+  /* 14px - Descrições secundárias, links e labels */
+  --text-base: 1rem;
+  /* 16px - Piso padrão de legibilidade (WCAG body floor) */
+  --text-md: 1.0625rem;
+  /* 17px - Parágrafos de abertura (lead prose) */
+  --text-lg: 1.125rem;
+  /* 18px - Subtítulos e títulos de cards */
+  --text-xl: 1.25rem;
+  /* 20px - Títulos modais e cabeçalhos intermediários */
+  --text-2xl: 1.5rem;
+  /* 24px - Destaques médios */
+  --text-3xl: 1.875rem;
+  /* 30px - Títulos de seção (mobile) */
+  --text-4xl: 2.25rem;
+  /* 36px - Títulos de seção (desktop) e Hero (mobile) */
+  --text-5xl: 2.75rem;
+  /* 44px - Hero display (tablet) */
+  --text-6xl: 3.25rem;
+  /* 52px - Hero display (desktop) */
 
   /* Alturas de Linha (Leading Contextual) */
-  --leading-tight: 1.15;   /* Títulos display grandes */
-  --leading-snug: 1.28;    /* Títulos de seção e cards */
-  --leading-normal: 1.55;  /* Rótulos e interface */
-  --leading-relaxed: 1.65; /* Parágrafos longos para leitura confortável */
+  --leading-tight: 1.15;
+  /* Títulos display grandes */
+  --leading-snug: 1.28;
+  /* Títulos de seção e cards */
+  --leading-normal: 1.55;
+  /* Rótulos e interface */
+  --leading-relaxed: 1.65;
+  /* Parágrafos longos para leitura confortável */
 
   /* Espaçamento entre Letras (Tracking Compensado para Dark Theme) */
-  --tracking-tight: -0.02em; /* Grandes cabeçalhos */
-  --tracking-normal: 0em;    /* Corpo de texto geral */
-  --tracking-wide: 0.04em;   /* Rótulos de interface e badges mono */
-  --tracking-wider: 0.08em;  /* Taglines em caixa-alta */
+  --tracking-tight: -0.02em;
+  /* Grandes cabeçalhos */
+  --tracking-normal: 0em;
+  /* Corpo de texto geral */
+  --tracking-wide: 0.04em;
+  /* Rótulos de interface e badges mono */
+  --tracking-wider: 0.08em;
+  /* Taglines em caixa-alta */
 }
 
 /* ---------------------------------------------------------------
@@ -1081,14 +1102,14 @@ header {
 
 /* Expansão exclusiva de largura para a seção de Avaliações no Desktop/Tablet */
 @media (min-width: 768px) {
-  .social-proof > .container {
+  .social-proof>.container {
     max-width: 100%;
     padding: 0 2rem;
   }
 }
 
 @media (min-width: 1024px) {
-  .social-proof > .container {
+  .social-proof>.container {
     max-width: 1520px;
     padding: 0 3rem;
   }
@@ -1227,7 +1248,8 @@ a.testimonial-card-premium[href]:focus-visible .google-review-pill {
   color: #ffffff;
 }
 
-@media (hover: none), (max-width: 767px) {
+@media (hover: none),
+(max-width: 767px) {
   a.testimonial-card-premium[href]::after {
     opacity: 0.92;
     transform: translateY(0);
@@ -1239,18 +1261,19 @@ a.testimonial-card-premium[href]:focus-visible .google-review-pill {
 
 /* Snap exato por bloco: 4 em 4 no tablet (2x2) e 6 em 6 no desktop (3x2) */
 @media (min-width: 768px) and (max-width: 1023px) {
-  .testimonials-slider > .testimonial-card-premium:nth-child(4n + 1) {
+  .testimonials-slider>.testimonial-card-premium:nth-child(4n + 1) {
     scroll-snap-align: start;
   }
 }
 
 @media (min-width: 1024px) {
-  .testimonials-slider > .testimonial-card-premium:nth-child(6n + 1) {
+  .testimonials-slider>.testimonial-card-premium:nth-child(6n + 1) {
     scroll-snap-align: start;
   }
 }
 
 @media (max-width: 767px) {
+
   /* Nota didática: O padding lateral calculado como metade da sobra entre a
   // largura real da trilha (100% do container + 2rem da margem negativa) e a
   // largura do card centraliza exatamente o 1º, os intermediários e o último
@@ -1577,6 +1600,7 @@ a.testimonial-card-premium[href]:focus-visible .google-review-pill {
     display: none;
   }
 }
+
 /* =================================================== */
 .social-proof-banner {
   margin: 25px auto 20px auto;
@@ -1984,10 +2008,20 @@ a.testimonial-card-premium[href]:focus-visible .google-review-pill {
 }
 
 .faq-answer {
-  max-height: 0;
+  block-size: 0;
   overflow: hidden;
-  transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: block-size 0.35s cubic-bezier(0.16, 1, 0.3, 1);
   background-color: rgba(0, 0, 0, 0.3);
+}
+
+.faq-item.active .faq-answer {
+  block-size: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-answer {
+    transition: none;
+  }
 }
 
 .faq-answer-inner {
@@ -2567,15 +2601,22 @@ textarea.form-input {
 
   /* Conteúdo expandido: sem borda, fundo transparente, alinhado à esquerda */
   .footer-accordion-content {
-    max-height: 0;
+    block-size: 0;
     overflow: hidden;
-    transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: block-size 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     background-color: transparent;
     border: none;
   }
 
   .footer-col-accordion.active .footer-accordion-content {
+    block-size: auto;
     border-top: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .footer-accordion-content {
+      transition: none;
+    }
   }
 
   .footer-accordion-content .footer-links,
@@ -2948,11 +2989,11 @@ textarea.form-input {
 // --------------------------------------------------------------- */
 /* Nota didática: Garante que os pseudo-elementos decorativos (::before/::after)
 // nunca interceptem cliques ou sobreponham textos/botões internos. */
-.services > .container,
-.features > .container,
-.social-proof > .container,
-.contact-faq-section > .container,
-.site-footer > .container {
+.services>.container,
+.features>.container,
+.social-proof>.container,
+.contact-faq-section>.container,
+.site-footer>.container {
   position: relative;
   z-index: 2;
 }
@@ -2981,15 +3022,13 @@ textarea.form-input {
 // em névoa fria e profundidade interna para absorver o encontro com o escuro */
 .services,
 .social-proof {
-  background: linear-gradient(
-    180deg,
-    #e6ebf2 0%,
-    #f5f7fa 64px,
-    #ffffff 152px,
-    #ffffff calc(100% - 152px),
-    #f5f7fa calc(100% - 64px),
-    #e3e8f0 100%
-  );
+  background: linear-gradient(180deg,
+      #e6ebf2 0%,
+      #f5f7fa 64px,
+      #ffffff 152px,
+      #ffffff calc(100% - 152px),
+      #f5f7fa calc(100% - 64px),
+      #e3e8f0 100%);
   border-top: none;
   border-bottom: none;
   box-shadow:
@@ -3055,40 +3094,34 @@ textarea.form-input {
 /* Tom da ponte sobre seções claras (Serviços e Avaliações) */
 .services::before,
 .social-proof::before {
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    rgba(52, 90, 135, 0.25) 18%,
-    rgba(52, 90, 135, 0.85) 50%,
-    rgba(52, 90, 135, 0.25) 82%,
-    transparent 100%
-  );
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(52, 90, 135, 0.25) 18%,
+      rgba(52, 90, 135, 0.85) 50%,
+      rgba(52, 90, 135, 0.25) 82%,
+      transparent 100%);
 }
 
 /* Tom da ponte sobre seções escuras (Diferenciais, Contato & FAQ e Rodapé) */
 .features::before,
 .contact-faq-section::before {
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    rgba(52, 90, 135, 0.35) 18%,
-    rgba(118, 165, 218, 0.9) 50%,
-    rgba(52, 90, 135, 0.35) 82%,
-    transparent 100%
-  );
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(52, 90, 135, 0.35) 18%,
+      rgba(118, 165, 218, 0.9) 50%,
+      rgba(52, 90, 135, 0.35) 82%,
+      transparent 100%);
 }
 
 /* Divisória mais discreta entre Contato (#0e1015) e Rodapé (#0b0d12) */
 .site-footer::before {
   height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.08) 20%,
-    rgba(118, 165, 218, 0.45) 50%,
-    rgba(255, 255, 255, 0.08) 80%,
-    transparent 100%
-  );
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.08) 20%,
+      rgba(118, 165, 218, 0.45) 50%,
+      rgba(255, 255, 255, 0.08) 80%,
+      transparent 100%);
 }
 
 /* Estado ativado durante a rolagem */
@@ -3103,6 +3136,7 @@ textarea.form-input {
 
 /* Respeito integral à acessibilidade de movimento reduzido */
 @media (prefers-reduced-motion: reduce) {
+
   .services::before,
   .features::before,
   .social-proof::before,
@@ -3139,6 +3173,7 @@ section[id],
 // 2. HERO MOBILE (ESTILO 2 COLUNAS DO DESKTOP) & MENU DRAWER LIMPO
 // --------------------------------------------------------------- */
 @media (max-width: 991px) {
+
   /* Nota didática: Posiciona o carrossel de fotos ocupando os 66% direitos
   // com alta clareza (opacity: 0.92), enquanto o degradê horizontal de 90deg
   // funde a coluna escura da esquerda (#14161b) suavemente para a direita —
@@ -3164,21 +3199,17 @@ section[id],
 
   .hero-banner-fade {
     background:
-      linear-gradient(
-        90deg,
+      linear-gradient(90deg,
         #14161b 0%,
         rgba(20, 22, 27, 0.86) 24%,
         rgba(20, 22, 27, 0.44) 52%,
         rgba(20, 22, 27, 0.1) 78%,
-        transparent 100%
-      ),
-      linear-gradient(
-        180deg,
+        transparent 100%),
+      linear-gradient(180deg,
         rgba(20, 22, 27, 0.32) 0%,
         transparent 14%,
         transparent 84%,
-        #14161b 100%
-      );
+        #14161b 100%);
   }
 
   .hero-text-banner {
@@ -3196,6 +3227,7 @@ section[id],
 }
 
 @media (max-width: 767px) {
+
   /* Nota didática: Mantém a gaveta do menu compacta encerrando exatamente
   // abaixo do botão "Solicitar atendimento" e oculta suavemente o CTA do Hero
   // enquanto o menu estiver aberto, eliminando a duplicação sem área vazia. */
