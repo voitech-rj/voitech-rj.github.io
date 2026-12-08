@@ -48,6 +48,48 @@ O registro deve ser objetivo e descrever o estado real do projeto. Não registra
 
 ## 4. Histórico
 
+### 2026-12-08 — Coluna desktop ampliada e Hero mobile compactada
+
+#### Alterado
+- **Hero (`style.css`)**: coluna de texto ampliada de forma fluida até `45rem`, mantendo o alinhamento do contêiner global; imagem reposicionada para preservar espaço de leitura.
+- **Tablet (`style.css`)**: altura da Hero limitada de acordo com a viewport nas larguras entre 768px e 991px.
+- **Tablet (`style.css`)**: tipografia do título ajustada ao espaço disponível.
+- **Mobile (`style.css`)**: altura máxima reduzida para `30rem`, crescimento proporcional ajustado para `74svh` e espaçamentos verticais compactados; em paisagem curta, mensagem e espaçamentos são reduzidos para manter o CTA visível.
+- **Documentação (`docs/04_DESIGN.md`, `docs/08_ERROS.md`)**: registrada a composição responsiva e a redução de espaço vazio no mobile.
+- **Validação visual**: conferida em desktop (1440×900), tablet (1024×768 e 820×1180), mobile retrato (390×844 e 360×800) e paisagem (844×390); CTA dentro da Hero e sem overflow horizontal.
+
+#### Motivo
+- Aproveitar melhor a área escura no desktop sem aplicar a largura ampliada no celular, onde o excesso de espaço vertical também precisava ser reduzido.
+
+#### Impacto
+- A largura do texto acompanha a tela no desktop, enquanto tablet e mobile mantêm limites próprios e o CTA permanece dentro do fluxo.
+
+### 2026-12-08 — Altura e contraste da Hero ajustados por viewport
+
+#### Alterado
+- **Hero (`style.css`)**: altura mínima passou a acompanhar a viewport no desktop, com limites entre `38rem` e `46rem`; no mobile, passou a crescer proporcionalmente à altura disponível, limitada a `38rem`.
+- **Hero mobile (`style.css`)**: reforçado o degradê escuro sob o texto para preservar leitura sobre a foto.
+- **Documentação (`docs/04_DESIGN.md`, `docs/08_ERROS.md`)**: registradas a proporção visual desejada e a correção de altura/contraste.
+
+#### Motivo
+- Dar mais presença à Hero em relação às seções seguintes sem impor uma altura fixa em dispositivos com telas menores ou em orientação paisagem.
+
+#### Impacto
+- A Hero ocupa mais espaço vertical em telas altas e mantém altura baseada no conteúdo quando a viewport é curta.
+
+### 2026-12-08 — Texto da Hero adaptado para desktop e mobile
+
+#### Alterado
+- **Hero (`index.html`, `style.css`)**: substituídas a chamada genérica e a ausência de descrição por textos específicos para desktop e mobile, alinhados ao fluxo real de avaliação, orçamento e aprovação.
+- **Hero mobile (`style.css`)**: ampliada a largura disponível para o texto e ajustada a hierarquia entre título, descrição e CTA.
+- **Documentação (`docs/04_DESIGN.md`, `docs/05_CONTEUDO.md`)**: registrada a adaptação de texto entre formatos e documentadas as versões atuais da Hero.
+
+#### Motivo
+- Melhorar o aproveitamento do espaço e apresentar uma mensagem própria para cada formato, com informações relevantes para quem procura manutenção em Niterói.
+
+#### Impacto
+- A Hero explica o serviço e o processo antes do contato, preservando a navegação para a solicitação de atendimento.
+
 ### 2026-12-07 — Hero Enxuto e Acordeões com Animação Nativa (`interpolate-size`)
 
 #### Alterado

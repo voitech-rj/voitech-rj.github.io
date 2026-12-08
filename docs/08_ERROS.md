@@ -37,6 +37,7 @@ Os status utilizados são:
 - **Não reproduzido** — problema relatado, mas que não pôde ser reproduzido.
 - **Descartado** — após análise, deixou de ser considerado um problema ou ficou fora do escopo.
 - **Adiado** — problema confirmado, mas sua correção foi deliberadamente postergada.
+- **Em validação** — correção implementada, aguardando validação visual ou funcional.
 
 ---
 
@@ -84,9 +85,17 @@ O registro deve ser objetivo e conter informações suficientes para que outra p
 
 ## 6. Problemas conhecidos
 
-### Nenhum problema confirmado registrado até o momento
+### HERO-001 — Texto genérico e estreito na Hero
 
-A documentação inicial do projeto ainda não realizou a auditoria completa de `index.html`, `style.css`, `script.js` e `assets/`. Portanto, não há neste momento uma lista técnica confiável de erros conhecidos que deva ser registrada aqui.
+- **Data:** 2026-12-08
+- **Status:** Resolvido
+- **Categoria:** Conteúdo, visual e responsividade
+- **Arquivo(s) afetado(s):** `index.html`, `style.css`
+- **Descrição:** A Hero apresentava somente um título genérico, sem explicar o processo de atendimento; no mobile, a composição podia deixar espaço vertical excessivo e, em paisagem curta, empurrar o CTA para baixo.
+- **Comportamento esperado:** A mensagem deve explicar o serviço e o próximo passo, com composição adequada para desktop e mobile.
+- **Causa:** Conteúdo pouco específico, ausência de uma descrição, limites de altura inadequados para mobile/paisagem e degradê insuficiente atrás do texto.
+- **Solução:** Criadas mensagens específicas para desktop e mobile; ampliada a coluna desktop; reduzidos a altura mínima e os espaçamentos mobile; em paisagem curta, aplicada mensagem compacta para manter o CTA visível; reforçado o degradê.
+- **Validação:** Conferida visualmente em navegador em 1440×900, 1024×768, 820×1180, 390×844, 360×800 e 844×390. Em todos os tamanhos, o CTA permaneceu dentro da Hero e não houve rolagem horizontal; em paisagem curta foi exibida a mensagem mobile compacta.
 
 Problemas somente devem ser adicionados após serem observados, reproduzidos ou confirmados por análise do código ou dos recursos publicados.
 

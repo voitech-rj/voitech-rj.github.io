@@ -137,6 +137,11 @@ A direção preferencial é:
 - descrição curta e clara;
 - ação principal evidente;
 - informação secundária sem competir com a ação principal;
+- textos adaptados para desktop e mobile quando isso melhorar a leitura, sem omitir informações essenciais;
+- altura responsiva suficiente para dar protagonismo à apresentação, limitada para evitar espaço vazio excessivo;
+- coluna desktop alinhada ao contêiner global e dimensionada para ocupar melhor a área escura, sem competir com a imagem;
+- espaçamento mobile ajustado ao conteúdo, evitando grandes áreas vazias acima ou abaixo da mensagem;
+- em telas pequenas na orientação paisagem, mensagem e espaçamentos compactados para manter o CTA visível;
 - elemento visual relacionado à informática somente quando agregar valor.
 
 Evitar:

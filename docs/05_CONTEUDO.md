@@ -89,19 +89,25 @@ Explicar imediatamente o que a Voitechrj oferece e conduzir o visitante para o c
 
 ### Conteúdo atual
 
-**Título:**
+**Texto para desktop:**
 
-> Sua Solução Rápida e Confiável.
+> Seu computador merece um diagnóstico claro e um serviço transparente.
 
-**Descrição:**
+> Avaliamos seu equipamento, explicamos o que precisa ser feito e informamos o orçamento antes de começar. Atendimento presencial com agendamento.
 
-> Especialistas em upgrade de performance, limpeza e manutenção. Agende a entrega do seu equipamento e deixe o resto conosco.
+**Texto para mobile:**
+
+> Seu PC ou notebook deu problema? Vamos entender juntos.
+
+> Conte o que aconteceu. A gente avalia, explica o orçamento e só começa com sua aprovação.
+
+**Identificação da atuação:**
+
+> Manutenção de computadores e notebooks em Niterói.
 
 ### Ações atuais
 
-- Agendar pelo WhatsApp
-- Ver Avaliações
-- Avaliar
+- Solicitar atendimento — direciona à seção de solicitação de atendimento.
 
 ### Diretriz futura
 
@@ -111,7 +117,7 @@ A Hero deve continuar respondendo rapidamente às três perguntas principais:
 2. Por que confiar?
 3. Como entrar em contato?
 
-O texto pode ser refinado durante o redesign, mas qualquer alteração deve preservar essa função.
+O texto deve refletir o atendimento real da Voitechrj, sem promessas absolutas, e pode ter versões específicas para desktop e mobile desde que ambas preservem essa função.
 
 ---
 
